@@ -11,10 +11,10 @@ Installation
    steps were tested with Anaconda3 - using a different distribution may
    require the installation of additional packages.
 
-   **Note:** Python 3.5.x is currently not recommended, because a fully 
-   functional QDSpy requires the hidapi package and that is not 
-   yet not available for the latest Python version (for details,
-   see below).
+   .. note:: Python 3.5.x is currently not recommended, because a fully 
+             functional QDSpy requires the hidapi package and that is not 
+             yet not available for the latest Python version (for details,
+             see below).
 
    You will need to start a windows shell can be started using ``cmd.exe`` or
    ``powershell.exe``. The latter is the better alternative, as it supports,
@@ -85,7 +85,34 @@ Installation
      int_digitalio_board_num = 0
      int_digitalio_device_num = 1
 
-5) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
+5) If you need gamma correction (currently Windows-only): Depending how strongly 
+   the color presentation needs to be changed, you may have to define/change a 
+   registry key that tells Windows normally to prevents too extreme color changes 
+   by the user. For details on gamma correction, see `here 
+   <https://msdn.microsoft.com/de-de/library/windows/desktop/jj635732%28v=vs.85%29.aspx#evolution_of_display_hardware>`_.
+
+   To deactivate Windows' safety measures, write the following text in a 
+   file with the extension ``.reg`` and double-click it:
+   :: 
+     [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM]
+     "GdiIcmGammaRange"=dword:00000100
+
+   To reactivate Windows' safety measures:
+   :: 
+     [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM]
+     "GdiIcmGammaRange"=dword:00000000
+
+   You may have to reboot for this change to become active.
+
+   Note that QDSpy currently uses Windows' ``SetDeviceGammaRamp`` function
+   to change gamma. The advantage is that it is very simple to use, however,
+   a side effect is that all connected screens are affected.
+
+   .. warning:: With the registry key set as described above, you can accidentally
+                turn all screens unreadable!!
+
+
+6) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
    keeping the internal folder substructure intact.
 
 Running the GUI version of QDSpy
@@ -184,3 +211,5 @@ Another way to compile and run stimulus scripts is by using the windows shell.
    Before displaying the stimulus, some information about the system is
    shown. To abort the stimulus, press ``Q``; note that (currently)
    the focus has to be on the stimulus window for these keys to be active.
+
+
