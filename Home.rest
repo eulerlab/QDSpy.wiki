@@ -115,7 +115,7 @@ Installation
   
    a) run Spyder (note that the first start can take some time).
    b) in the menu, select `Tools`, then `PYTHONPATH manager`
-   c) add the path to the QDSpy folder and press the `synchronize`button.
+   c) add the path to the QDSpy folder and press the `synchronize` button.
 
    Note that open powershells need to be restarted to acknowledge this change.
    
