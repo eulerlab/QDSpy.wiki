@@ -108,14 +108,14 @@ Installation
 7) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
    keeping the internal folder substructure intact.
 
-8) It is important to add the path to the QDSpy main folder to the `PYTHONPATH`
+8) It is important to add the path to the QDSpy main folder to the ``PYTHONPATH``
    environment variable. If this variable does not yet exist, it needs to be
    created. There are several ways to do this but the easiest way is probably
    using Spyder, which comes with the Anaconda package.
   
    a) run Spyder (note that the first start can take some time).
-   b) in the menu, select `Tools`, then `PYTHONPATH manager`
-   c) add the path to the QDSpy folder and press the `synchronize` button.
+   b) in the menu, select ``Tools``, then ``PYTHONPATH manager``
+   c) add the path to the QDSpy folder and press the ``synchronize`` button.
 
    Note that open powershells need to be restarted to acknowledge this change.
    
@@ -217,3 +217,5 @@ Another way to compile and run stimulus scripts is by using the windows shell.
    Before displaying the stimulus, some information about the system is
    shown. To abort the stimulus, press ``Q``; note that (currently)
    the focus has to be on the stimulus window for these keys to be active.
+
+
