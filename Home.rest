@@ -42,6 +42,14 @@ Installation
 5) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
    keeping the internal folder substructure intact.
 
+   .. warning:: If you use GitHub desktop to update your installation from the 
+                  repository, please make sure that you save copies of your 
+                  stimulus files and the QDSpy configuration file ``QDSpy.ini``. 
+                  To avoid overwriting existing ``QDSpy.ini``, the repository
+                  does not contain one, however, the existing one might be
+                  deleted by the sync.  
+
+
 6) To run QDSpy, it is important to add the path to the QDSpy main folder to 
    the ``PYTHONPATH`` environment variable. If this variable does not yet 
    exist, it needs to be created. There are several ways to do this; an easy
@@ -53,6 +61,7 @@ Installation
 
    Note that open powershells need to be restarted to acknowledge this change.
 
+|
 
 If you do not use any special hardware (e.g. digital I/O, a lightcrafter etc)
 or do not need gamma correction, you can proceed to the section 
@@ -93,8 +102,6 @@ steps.
    
    Now try again importing ``hid`` as described above.
 
-|
-
 8) If you plan to use a digital I/O card from `Measurement Computing 
    <http://www.mccdaq.com>`_, you need to install their `Universal Library
    <http://www.mccdaq.com/daq-software/universal-library.aspx>`_ 
@@ -106,10 +113,32 @@ steps.
 
      [Timing]
      bool_use_digitalio = True
+     ...
+
+   Measurement Computing's Universal Library comes with an application 
+   called "InstaCal", which provides you with the board and device number to
+   be set here:
+
+   .. code-block:: ini
+
+     ...
      int_digitalio_board_num = 0
      int_digitalio_device_num = 1
+     ...
 
-|
+   Adjust the following lines according to port (e.g. "A") and pin (e.g. "2")
+   that gives out the stimulus marker. The input port definition is not yet used,
+   however, it is recommended to use a different port (currently, QDSpy ignores
+   the output pin and sets the complete output port according to the marker 
+   status!).
+
+   .. code-block:: ini
+
+     ... 
+     int_digitalio_port_out = A
+     int_digitalio_pin_markerOut = 2
+     int_digitalio_port_in = B
+
 
 9) If you need gamma correction (currently Windows-only): Depending how strongly 
    the color presentation needs to be changed, you may have to define/change a 
@@ -240,3 +269,5 @@ Another way to compile and run stimulus scripts is by using the windows shell.
    Before displaying the stimulus, some information about the system is
    shown. To abort the stimulus, press ``Q``; note that (currently)
    the focus has to be on the stimulus window for these keys to be active.
+
+
