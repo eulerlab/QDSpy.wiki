@@ -14,32 +14,42 @@ Installation
    ``powershell.exe``. The latter is the better alternative, as it supports,
    among other things, a Unix-like syntax.
 
-2) Anaconda may not come with PyOpenGL, therefore execute in the shell:
+2) The software needs several packages that may or may not be included the 
+   Anaconda distribution used. These include 
+   `PyOpenGL <https://pypi.python.org/pypi/PyOpenGL>`_,
+   `pyglet <http://www.pyglet.org/>`_ 
+   and `MoviePy <http://zulko.github.io/moviepy/>`_; furthermore, some example 
+   stimulus scripts may use `seaborn <http://seaborn.pydata.org/>`_. 
+   Therefore, execute in the shell:
    :: 
      pip install pyopengl 
-
-
-3) Install the `pyglet <http://www.pyglet.org/>`_ extension by executing in the
-   shell:
-   ::
      pip install pyglet
-
-4) Install `MoviePy <http://zulko.github.io/moviepy/>`_, which is a Python module
-   for script-based movie editing and that QDSpy uses to display videos:
-   ::
      pip install moviepy
+     pip install seaborn
 
-   .. note:: When Python imports moviepy for the first time - and this will
+   .. note:: MoviePy is a which is a Python module for script-based movie 
+                editing, which is used by QDSpy to display videos.
+             
+                When Python imports moviepy for the first time - and this will
                 happen when QDSpy is started - moviepy checks if the software 
                 FFMPEG for video reading and writing is present on the machine. 
                 If not, it automatically downloads `ffmpeg.win32.exe` from 
                 `https://github.com/imageio/imageio-binaries/tree/master/ffmpeg` 
                 and stores it under ``...\AppData\Local\imageio\ffmpeg``.
+                
                 If you consider this behaviour irritating, please find instructions
                 for manual installation on the 
                 `Anaconda site <https://anaconda.org/pypi/moviepy>`_.
+                
+                If you know what you are doing, you can manually install the 
+                software using the following commands in a shell:
+                
+                (a) ``pip install imageio``
+                (b) run ``python``, ...
+                (c) and ``import imageio`` and then ``imageio.plugins.ffmpeg.download()``.
+                
 
-5) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
+3) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
    keeping the internal folder substructure intact.
 
    .. warning:: If you use GitHub desktop to update your installation from the 
@@ -50,7 +60,7 @@ Installation
                   deleted by the sync.  
 
 
-6) To run QDSpy, it is important to add the path to the QDSpy main folder to 
+4) To run QDSpy, it is important to add the path to the QDSpy main folder to 
    the ``PYTHONPATH`` environment variable. If this variable does not yet 
    exist, it needs to be created. There are several ways to do this; an easy
    way is using Spyder, which comes with the Anaconda package:
@@ -68,7 +78,7 @@ or do not need gamma correction, you can proceed to the section
 `Running the GUI version of QDSpy`_. Otherwise continue with the following 
 steps.
 
-7) If you plan to use the LightCrafter 4500 not only as a displaying device
+5) If you plan to use the LightCrafter 4500 not only as a displaying device
    but also want to configure it via QDSpy (via USB), then you will need 
    the hidapi package.
 
@@ -102,7 +112,7 @@ steps.
    
    Now try again importing ``hid`` as described above.
 
-8) If you plan to use a digital I/O card from `Measurement Computing 
+6) If you plan to use a digital I/O card from `Measurement Computing 
    <http://www.mccdaq.com>`_, you need to install their `Universal Library
    <http://www.mccdaq.com/daq-software/universal-library.aspx>`_ 
    (the 64-bit version). Note that you'll need to reboot before the library is
@@ -140,7 +150,7 @@ steps.
      int_digitalio_port_in = B
 
 
-9) If you need gamma correction (currently Windows-only): Depending how strongly 
+7) If you need gamma correction (currently Windows-only): Depending how strongly 
    the color presentation needs to be changed, you may have to define/change a 
    registry key that tells Windows normally to prevents too extreme color changes 
    by the user. For details on gamma correction, see `here 
