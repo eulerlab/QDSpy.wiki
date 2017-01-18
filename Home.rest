@@ -27,7 +27,7 @@ Installation
      pip install moviepy
      pip install seaborn
 
-   *.. note:: MoviePy is a which is a Python module for script-based movie 
+   .. note:: MoviePy is a which is a Python module for script-based movie 
                 editing, which is used by QDSpy to display videos.
              
                 When Python imports moviepy for the first time - and this will
