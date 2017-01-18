@@ -27,7 +27,7 @@ Installation
      pip install moviepy
      pip install seaborn
 
-   .. note:: MoviePy is a which is a Python module for script-based movie 
+   *.. note:: MoviePy is a which is a Python module for script-based movie 
                 editing, which is used by QDSpy to display videos.
              
                 When Python imports moviepy for the first time - and this will
@@ -46,7 +46,7 @@ Installation
                 
                 (a) ``pip install imageio``
                 (b) run ``python``, ...
-                (c) and ``import imageio`` and then ``imageio.plugins.ffmpeg.download()``.
+                (c) and ``import imageio`` and then ``imageio.plugins.ffmpeg.download()``.*
                 
 
 3) Copy the content of the .zip file into a folder (e.g. ``C:\User\QDSpy``),
