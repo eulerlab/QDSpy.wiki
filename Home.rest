@@ -17,15 +17,14 @@ Installation
 2) The software needs several packages that may or may not be included the 
    Anaconda distribution used. These include 
    `PyOpenGL <https://pypi.python.org/pypi/PyOpenGL>`_,
-   `pyglet <http://www.pyglet.org/>`_,
-   `MoviePy <http://zulko.github.io/moviepy/>`_ and `PyQT5 <https://www.riverbankcomputing.com/software/pyqt/download5>`_; furthermore, some example 
+   `pyglet <http://www.pyglet.org/>`_, and 
+   `MoviePy <http://zulko.github.io/moviepy/>`_ ; furthermore, some example 
    stimulus scripts may use `seaborn <http://seaborn.pydata.org/>`_. 
    Therefore, execute in the shell:
    :: 
      pip install pyopengl 
      pip install pyglet
      pip install moviepy
-     pip install pyqt5
      pip install seaborn
      
    .. note:: MoviePy is a which is a Python module for script-based movie 
