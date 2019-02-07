@@ -83,7 +83,7 @@ steps.
    but also want to configure it via QDSpy (via USB), then you will need 
    the hidapi package.
 
-   For Python 3.4 and 3.5 (both 64 bit), pre-compiled libraries 
+   For Python 3.4 through 3.6 (both 64 bit), pre-compiled libraries 
    (``hid.cp3x-win_amd64.pyd``) are provided in ``...\QDSpy\Devices``. To test
    if it works, run python in the main directory and try to import ``hid``
    from the ``...\QDSpy\Devices`` subfolder:
