@@ -5,7 +5,7 @@ Getting ready
 Installation
 ----------------------------------------------
 
-1) Install a current python distribution (**64-bit, Python 3.5.x**), e.g.
+1) Install a current python distribution (**64-bit, Python 3.7.x**), e.g.
    `Anaconda <https://store.continuum.io/cshop/anaconda/>`_. The following
    steps were tested with Anaconda3 - using a different distribution may
    require the installation of additional packages.
@@ -26,6 +26,7 @@ Installation
      pip install pyglet
      pip install moviepy
      pip install seaborn
+     pip install pyqt5
      
    .. note:: MoviePy is a which is a Python module for script-based movie 
                 editing, which is used by QDSpy to display videos.
