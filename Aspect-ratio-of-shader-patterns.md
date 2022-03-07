@@ -1,5 +1,3 @@
-## Aspect ratio of shader patterns
-
 [`SquareWaveGratingMix3.cl`](https://github.com/eulerlab/QDSpy/blob/experimental/Shader/SquareWaveGratingMix3.cl) illustrates how to consider the display's aspect ratio in a shader file. In future versions it is planned that shaders get access to the current aspect ration set in QDSpy; currently, this value needs to be defined explictiely.
 
 The aspect ratio is defined as y-to-x:
