@@ -2,6 +2,7 @@
 
 * Started to enable QDSpy running under Linux (work in progress)
 * Added a [shader example](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns) that shows how to deal with display aspect ratio
+* Started Wiki
 
 ### 0.78beta
 
