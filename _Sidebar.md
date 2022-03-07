@@ -1,0 +1,1 @@
+- [Aspect ratio of shader patterns](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns)  
