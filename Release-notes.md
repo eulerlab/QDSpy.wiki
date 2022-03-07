@@ -3,7 +3,7 @@
 * Started to enable QDSpy running under Linux (work in progress)
 * Added a [shader example](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns) that shows how to deal with display aspect ratio
 
-### 0.78beta - experimental branch
+### 0.78beta
 
 * Module ``Devices.lightcrafter`` now contains the essential API commands required to setup the pattern mode.
   For details and example scripts, see [`documentation`](http://qdspy.eulerlab.de/lightcrafter.html).
