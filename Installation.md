@@ -36,8 +36,3 @@ conda deactivate
 conda env remove -n qdspy
 ```
 
-
-### Documentation
-
-For documentation, see [here](http://qdspy.eulerlab.de).  
-To jump to installation, see [here](http://qdspy.eulerlab.de/installation.html#installation).
