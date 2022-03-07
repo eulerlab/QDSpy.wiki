@@ -1,7 +1,7 @@
 For detailed instructions, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
 For a newer (quicker) installation procedure, see [below](https://github.com/eulerlab/QDSpy/wiki/Installation#new-quicker-installation-beta).
 
-## New quick(er) installation underr Windows (beta)
+## Quick installation under Windows (beta)
 
 This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [further below](https://github.com/eulerlab/QDSpy/wiki/Installation#installation-under-linux-experimental). The following instructions assume that you are using a fairly recent Anaconda distribution. The advantage of this installation procedure is that it uses a virtual (`conda`) environment and therefore does not touch your current Python installation.
 
