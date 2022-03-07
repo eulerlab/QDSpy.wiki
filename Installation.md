@@ -1,5 +1,5 @@
 For detailed instructions, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
-For a newer (quicker) installation procedure, see [below]().
+For a newer (quicker) installation procedure, see [below](https://github.com/eulerlab/QDSpy/wiki/Installation#new-quicker-installation-beta).
 
 ## New quick(er) installation (beta)
 
