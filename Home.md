@@ -1,4 +1,4 @@
-For the manual, see [here](http://qdspy.eulerlab.de/)
+For the manual, see [here](http://qdspy.eulerlab.de/).  
 For practical notes, see below
 
 ### Notes
