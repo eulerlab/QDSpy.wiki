@@ -36,3 +36,22 @@ conda deactivate
 conda env remove -n qdspy
 ```
 
+## Installation under Linux (experimental)
+
+If running Raspberry Pi OS (standard Linux) on a RPi, use `pip3`.
+
+`hidapi` (e.g. Ubuntu):
+```
+sudo apt-get install python-dev libusb-1.0-0-dev libudev-dev
+sudo pip install --upgrade setuptools
+sudo pip install hidapi
+```
+Download the respective wheel file from [pypi.org](https://pypi.org/project/hidapi/#files) and extract it into `.../QDSpy/Devices`.
+
+`hidapi` (Raspberry Pi OS):
+```
+sudo apt install libhidapi-hidraw0
+sudo apt install libhidapi-libusb0
+sudo pip3 install hidapi hid
+```
+pip3 install --ugrade numpy
