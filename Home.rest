@@ -1,4 +1,6 @@
 For the manual, see [here](http://qdspy.eulerlab.de/)
 For practical notes, see below
 
- 1. [Notes](https://github.com/eulerlab/QDSpy/wiki/Notes)  
+### Notes
+
+- [Aspect ratio of shader patterns](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns)  
