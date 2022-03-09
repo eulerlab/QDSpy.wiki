@@ -1,4 +1,13 @@
-### 0.80beta - experimental branch
+### 0.81beta - experimental branch
+
+* Nnew command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
+  * Only tested with a standard Arduino boards (UNO, Mini, Nano)
+  * I changed the baud rate to 230400 to reduce latencies; this is reflected in the new Arduino code. Note that the previous script used a lower baud rate (115200)
+  * Trigger-out (marker) is as before via pin 13
+  * Trigger-in is via pin 2, responding to a rising signal edge (which can be changed in the script, if needed)
+  * One can connect an LED to pin 12; then the LED lights up when a trigger is detected.
+
+### 0.80beta
 
 * Started to enable QDSpy running under Linux (work in progress)
 * Added a [shader example](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns) that shows how to deal with display aspect ratio
