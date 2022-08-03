@@ -1,3 +1,55 @@
+hostname `raspberrypi`  
+user `qdspy`  
+password `Rabbit`  
+
+SSH and I2C enabled; bluetooth off
+
+if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`) then remove all
+keys belonging to that host
+```
+ssh-keygen -R raspberrypi
+```
+
+```
+python3 -m venv qdspy
+source qdspy/bin/activate
+
+pip install --upgrade pip
+git clone -b experimental https://github.com/eulerlab/QDSpy.git
+
+sudo apt-get install libatlas-base-dev
+pip install --upgrade numpy
+
+sudo apt-get install mesa-utils
+
+sudo apt install libhidapi-hidraw0
+sudo apt install libhidapi-libusb0
+pip install hidapi hid
+
+pip install pyglet==1.4.10
+pip install moviepy psutil pyserial
+pip install pyopengl
+```
+
+```
+sudo nano ~/.bashrc
+```
+Add:
+```
+PATH="${PATH}:/home/qdspy/QDSpy"
+export PATH
+PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
+export PYTHONPATH
+```
+Reboot.
+
+
+-----
+
+
+
+
+
 If running Raspberry Pi OS (standard Linux) on a RPi, use `pip3`.
 
 `hidapi` (e.g. Ubuntu):
