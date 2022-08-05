@@ -9,7 +9,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 - the hostname is `raspberrypi`, 
 - with a user `qdspy` and the password being `Rabbit`. 
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
-- The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`)
+- The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`).
 
 > Hint: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
@@ -20,24 +20,28 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     python3 -m venv qdspy
     source qdspy/bin/activate
     ```
-2. Make sure that `pip` is up to date:
+2. Make sure that `pip` is up to date and clone the experimental branch of QDSpy:
 
-pip install --upgrade pip
-git clone -b experimental https://github.com/eulerlab/QDSpy.git
+    ```
+    pip install --upgrade pip
+    git clone -b experimental https://github.com/eulerlab/QDSpy.git
+    ```
 
-sudo apt-get install libatlas-base-dev
-pip install --upgrade numpy
+3. Install required packages:
+    
+    ``` 
+    sudo apt-get install libatlas-base-dev
+    pip install --upgrade numpy
+    sudo apt-get install mesa-utils
+    sudo apt install libhidapi-hidraw0
+    sudo apt install libhidapi-libusb0
+    pip install hidapi hid
+    pip install pyglet==1.4.10
+    pip install moviepy psutil pyserial
+    pip install pyopengl
+    ```
 
-sudo apt-get install mesa-utils
 
-sudo apt install libhidapi-hidraw0
-sudo apt install libhidapi-libusb0
-pip install hidapi hid
-
-pip install pyglet==1.4.10
-pip install moviepy psutil pyserial
-pip install pyopengl
-```
 
 ```
 sudo nano ~/.bashrc
