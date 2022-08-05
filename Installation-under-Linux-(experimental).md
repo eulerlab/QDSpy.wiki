@@ -4,13 +4,23 @@
 
 ### Installation on a Raspberry Pi 4
 
-The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is assumed that the hostname is `raspberrypi`, with a user `qdspy` and the password being `Rabbit`. SSH and I2C must be enabled; bluetooth should be off if not needed.
+The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is assumed that:
+
+- the hostname is `raspberrypi`, 
+- with a user `qdspy` and the password being `Rabbit`. 
+- SSH and I2C must be enabled; bluetooth should be off if not needed.
+- The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`)
 
 > Hint: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
-```
-python3 -m venv qdspy
-source qdspy/bin/activate
+1. Start by creating a new Python environment in the `home` directory and activate the enviromnent:
+
+    ```
+    cd ~
+    python3 -m venv qdspy
+    source qdspy/bin/activate
+    ```
+2. Make sure that `pip` is up to date:
 
 pip install --upgrade pip
 git clone -b experimental https://github.com/eulerlab/QDSpy.git
