@@ -55,11 +55,22 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     ```
     ... and reboot.
 
-5. ...
-```
-export DISPLAY=:0
-...
-```
+5. Test the installation
+
+    After the reboot, re-activate the Python environment and change into the `QDSpy` folder: 
+    ```
+    source qdspy/bin/activate
+    cd QDSpy
+    ```
+    If you are in a remote SSH shell, make sure that a display for the QDSpy stimulus window is known:
+    ```
+    export DISPLAY=:0
+    ````
+    Start a test stimulus:
+    ``` 
+    python Stimulus/RGC_BWNoise_2.py
+    ```
+
 
 ### Current issues
 
