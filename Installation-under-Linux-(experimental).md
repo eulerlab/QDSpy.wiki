@@ -58,3 +58,7 @@ export DISPLAY=:0
 - `SwapIntervalEXT()` not supported?
 - so far no GUI
 
+### Contributing via github
+
+https://github.com/cli/cli/blob/trunk/docs/install_linux.md
+
