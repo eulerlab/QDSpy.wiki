@@ -1,3 +1,7 @@
+- [Installation on a Raspberry Pi 4]()
+- [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
+- [Github notes (a reminder to myself ...)]()
+
 ### Installation on a Raspberry Pi 4
 
 The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye).
