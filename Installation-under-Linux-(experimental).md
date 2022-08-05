@@ -62,3 +62,17 @@ export DISPLAY=:0
 
 https://github.com/cli/cli/blob/trunk/docs/install_linux.md
 
+```
+git config --global user.name "teuler"
+git config --global user.email "thomas.euler@cin.uni-tuebingen.de"
+git add .
+git commit -m "Make RPi compatible"
+```
+If needed:
+```
+gh auth login
+```
+Then finally:
+``` 
+git push origin experimental
+``` 
