@@ -41,20 +41,21 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     pip install pyopengl
     ```
 
+4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
 
+    ```
+    sudo nano ~/.bashrc
+    ```
+    Add the following lines at the end:
+    ```
+    PATH="${PATH}:/home/qdspy/QDSpy"
+    export PATH
+    PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
+    export PYTHONPATH
+    ```
+    ... and reboot.
 
-```
-sudo nano ~/.bashrc
-```
-Add:
-```
-PATH="${PATH}:/home/qdspy/QDSpy"
-export PATH
-PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
-export PYTHONPATH
-```
-Reboot.
-
+5. ...
 ```
 export DISPLAY=:0
 ...
