@@ -62,21 +62,15 @@ export DISPLAY=:0
 - `SwapIntervalEXT()` not supported?
 - so far no GUI
 
-### Contributing via github
+### GitHub notes
 
-https://github.com/cli/cli/blob/trunk/docs/install_linux.md
+If the repository was cloned using HTTPS, it is recommended to use GitHub CLI for managing credentials. To install `gh`, go [here](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Then authenticate to Git using `gh auth login` and follow the instructions.
 
+To contribute changes:
 ```
-git config --global user.name "teuler"
-git config --global user.email "thomas.euler@cin.uni-tuebingen.de"
+git config --global user.name "user_name"
+git config --global user.email "email_address"
 git add .
-git commit -m "Make RPi compatible"
-```
-If needed:
-```
-gh auth login
-```
-Then finally:
-``` 
+git commit -m "what has changed"
 git push origin experimental
 ``` 
