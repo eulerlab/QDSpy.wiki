@@ -4,9 +4,7 @@
 
 ### Installation on a Raspberry Pi 4
 
-The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye).
-
-It is assumed that the hostname is `raspberrypi`, with a user `qdspy` and the password being `Rabbit`. SSH and I2C must be enabled; bluetooth should be off if not needed.
+The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is assumed that the hostname is `raspberrypi`, with a user `qdspy` and the password being `Rabbit`. SSH and I2C must be enabled; bluetooth should be off if not needed.
 
 > Hint: __When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`.__
 
