@@ -6,17 +6,9 @@
 
 The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye).
 
-hostname `raspberrypi`  
-user `qdspy`  
-password `Rabbit`  
+It is assumed that the hostname is `raspberrypi`, with a user `qdspy` and the password being `Rabbit`. SSH and I2C must be enabled; bluetooth should be off if not needed.
 
-SSH and I2C enabled; bluetooth off
-
-if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`) then remove all
-keys belonging to that host
-```
-ssh-keygen -R raspberrypi
-```
+> Hint: __When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`.__
 
 ```
 python3 -m venv qdspy
