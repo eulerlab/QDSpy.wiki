@@ -1,6 +1,6 @@
 - [Installation on a Raspberry Pi 4]()
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
-- [Github notes (a reminder to myself ...)]()
+- [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
 
 ### Installation on a Raspberry Pi 4
 
@@ -62,7 +62,7 @@ export DISPLAY=:0
 - `SwapIntervalEXT()` not supported?
 - so far no GUI
 
-### GitHub notes
+### GitHub notes (a reminder to myself ...)
 
 If the repository was cloned using HTTPS, it is recommended to use GitHub CLI for managing credentials. To install `gh`, go [here](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Then authenticate to Git using `gh auth login` and follow the instructions.
 
