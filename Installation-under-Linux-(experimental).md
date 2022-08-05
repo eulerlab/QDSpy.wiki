@@ -1,3 +1,7 @@
+### Installation on a Raspberry Pi 4
+
+The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye).
+
 hostname `raspberrypi`  
 user `qdspy`  
 password `Rabbit`  
@@ -47,3 +51,10 @@ Reboot.
 export DISPLAY=:0
 ...
 ```
+
+### Current issues
+
+- use of shaders unclear
+- `SwapIntervalEXT()` not supported?
+- so far no GUI
+
