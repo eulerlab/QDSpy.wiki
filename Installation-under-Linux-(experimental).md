@@ -1,6 +1,7 @@
 - [Installation on a Raspberry Pi 4]()
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
+- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np
 
 ### Installation on a Raspberry Pi 4
 
@@ -71,7 +72,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     python Stimulus/RGC_BWNoise_2.py
     ```
 
-### Using QDSpy to display stimuli on a TI [DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
+### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
 
 > DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
