@@ -71,16 +71,25 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     python Stimulus/RGC_BWNoise_2.py
     ```
 
+### Using QDSpy to display stimuli on a TI [DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
+
+> DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
+
+1. Use the provided ribbon cable to set up the connection between the LCr and the RPi 4 as described in the LCr's manual ([dlpu103a.pdf](https://www.ti.com/lit/pdf/dlpu103).
+
+2. Modify `boot/config.txt` according to the LCr manual; a tested configuration file is also available [here](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/config.txt). 
+
+3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-22`) and change `i2c.py` accordingly.
+
+--
+
+python Devices/dldcr230/init_parallel_mode.py
+
 ### Current issues
 
 - use of shaders unclear
 - `SwapIntervalEXT()` not supported?
 - so far no GUI
-
-### DLDCR2030 ...
-
-- Make sure that the correct I2C port is selected. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-22`) and change in `i2c.py` provided with the TI tools accordingly.
-
 
 
 ### GitHub notes (a reminder to myself ...)
