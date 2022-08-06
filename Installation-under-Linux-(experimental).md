@@ -1,7 +1,7 @@
 - [Installation on a Raspberry Pi 4]()
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
-- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np
+- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 
 ### Installation on a Raspberry Pi 4
 
