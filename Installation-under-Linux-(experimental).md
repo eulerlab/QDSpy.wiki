@@ -74,6 +74,8 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 
 ### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
 
+A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
+
 > DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
 > NOTE: _Other than described in the manual, the LCr seems to need more that 5 V; in my hands 5.5 V were needed to run it reliable (keep it from rebooting)._
@@ -84,9 +86,19 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 
 3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-22`) and change `i2c.py` accordingly.
 
---
+4. Configure LCr for parallel mode, basically making it a display that the Raspberry Pi can use.
+    ```
+    source qdspy/bin/activate
+    cd ~/QDSpy
+    export DISPLAY=:0
+    python Devices/dldcr230/init_parallel_mode.py
+    ```
+    Now the Raspbian desktop should be visible.
 
-python Devices/dldcr230/init_parallel_mode.py
+4. Run a stimulus
+    ```
+    python Stimulus/RGC_BWNoise_2.py
+    ``` 
 
 ### Current issues
 
