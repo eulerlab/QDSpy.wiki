@@ -71,12 +71,17 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     python Stimulus/RGC_BWNoise_2.py
     ```
 
-
 ### Current issues
 
 - use of shaders unclear
 - `SwapIntervalEXT()` not supported?
 - so far no GUI
+
+### DLDCR2030 ...
+
+- Make sure that the correct I2C port is selected. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-22`) and change in `i2c.py` provided with the TI tools accordingly.
+
+
 
 ### GitHub notes (a reminder to myself ...)
 
