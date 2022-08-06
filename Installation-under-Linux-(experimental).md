@@ -1,7 +1,7 @@
 - [Installation on a Raspberry Pi 4]()
+- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
-- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 
 ### Installation on a Raspberry Pi 4
 
@@ -102,9 +102,9 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
 
 ### Current issues
 
-- use of shaders unclear
-- `SwapIntervalEXT()` not supported?
-- so far no GUI
+- Use of shaders unclear ...
+- `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
+- So far no GUI
 
 
 ### GitHub notes (a reminder to myself ...)
