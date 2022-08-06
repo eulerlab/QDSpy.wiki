@@ -12,7 +12,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
 - The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`).
 
-> Hint: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
+> NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
 1. Start by creating a new Python environment in the `home` directory and activate the enviromnent:
 
@@ -75,6 +75,8 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 ### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
 
 > DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
+
+> NOTE: _Other than described in the manual, the LCr seems to need more that 5 V; in my hands 5.5 V were needed to run it reliable (keep it from rebooting)._
 
 1. Use the provided ribbon cable to set up the connection between the LCr and the RPi 4 as described in the LCr's manual ([dlpu103a.pdf](https://www.ti.com/lit/pdf/dlpu103)).
 
