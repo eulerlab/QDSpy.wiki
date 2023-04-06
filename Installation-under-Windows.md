@@ -9,7 +9,7 @@ This is for Windows only; for instructions how to experimentally (!) install QDS
       ```    
       git clone https://github.com/eulerlab/QDSpy.git
       ```
-   or
+      or
       ```
       git clone -b experimental https://github.com/eulerlab/QDSpy.git
       ```
