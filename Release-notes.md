@@ -1,5 +1,6 @@
 ### 0.82beta - experimental and main branch merged
 * Small bug related to the newest `numpy` version removed
+* New installation procedure using `conda`
 
 ### 0.81beta - experimental branch
 
