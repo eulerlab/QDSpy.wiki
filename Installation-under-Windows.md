@@ -20,14 +20,17 @@ This is for Windows only; for instructions how to experimentally (!) install QDS
    cd qdspy
    conda env create -f qdspy.yaml
    ```
-   To check if successful, run:
+
+3. To check if successful, run:
+
    ```
    conda env list
    ```
-3. Activating this conda environment under Windows does not always work reliably. Therefore, run the "conda prompt" 
+
+4. Activating this conda environment under Windows does not always work reliably. Therefore, run the "conda prompt" 
    from your start menu and then go there back into your QDSpy folder.
 
-4. In the conda prompt window, activate the conda environment and set the path to the new QDSpy folder (replace `c:\qdspy` by the path to your QDSpy folder):
+5. In the conda prompt window, activate the conda environment and set the path to the new QDSpy folder (replace `c:\qdspy` by the path to your QDSpy folder):
  
    ```
    conda activate qdspy
