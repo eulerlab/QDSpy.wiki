@@ -6,6 +6,7 @@ For a newer (quicker) installation procedure, see [below](https://github.com/eul
 This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). The following instructions assume that you are using a fairly recent Anaconda distribution. The advantage of this installation procedure is that it uses a virtual (`conda`) environment and therefore should not touch your current Python installation.
 
 1. Clone the branch of choice to a new location on your drive:
+
    ```    
    git clone https://github.com/eulerlab/QDSpy.git
    ```
@@ -14,6 +15,7 @@ This is for Windows only; for instructions how to experimentally (!) install QDS
    git clone -b experimental https://github.com/eulerlab/QDSpy.git
    ```
 2. Change into that folder and create a new conda environment using the `qdspy.yaml` file:
+
    ```
    cd qdspy
    conda env create -f qdspy.yaml
@@ -24,7 +26,9 @@ This is for Windows only; for instructions how to experimentally (!) install QDS
    ```
 3. Activating this conda environment under Windows does not always work reliably. Therefore, run the "conda prompt" 
    from your start menu and then go there back into your QDSpy folder.
+
 4. In the conda prompt window, activate the conda environment and set the path to the new QDSpy folder (replace `c:\qdspy` by the path to your QDSpy folder):
+ 
    ```
    conda activate qdspy
    conda develop 'c:\qdspy' 
