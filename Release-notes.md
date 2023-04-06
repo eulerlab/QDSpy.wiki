@@ -1,6 +1,6 @@
 ### 0.81beta - experimental branch
 
-* Nnew command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
+* New command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
   * Only tested with a standard Arduino boards (UNO, Mini, Nano)
   * I changed the baud rate to 230400 to reduce latencies; this is reflected in the new Arduino code. Note that the previous script used a lower baud rate (115200)
   * Trigger-out (marker) is as before via pin 13
