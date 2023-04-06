@@ -1,3 +1,6 @@
+### 0.82beta - experimental and main branch merged
+* Small bug related to the newest `numpy` version removed
+
 ### 0.81beta - experimental branch
 
 * New command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
