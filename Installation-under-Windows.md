@@ -38,3 +38,9 @@ conda deactivate
 conda env remove -n qdspy
 ```
 
+### Troubleshooting
+
+- In case `PyQt5` does not load (e.g., `ImportError: DLL load failed while importing QtWidgets [...]`), try reinstalling `PyQt5` from within the conda environment with pip3:  
+  ```
+  pip3 install PyQt5 --user --ignore-installed
+  ```
