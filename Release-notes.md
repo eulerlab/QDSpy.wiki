@@ -1,5 +1,5 @@
 ### 0.82beta - experimental and main branch merged
-* Thomas Zenkel, Jonathan Oesterle: With the following config changes the stimulus is written as a `numpy.array` to a file named `RecordingStimuli/stim_name.pickle`:
+* 2024-04 | Thomas Zenkel, Jonathan Oesterle: With the following config changes the stimulus is written as a `numpy.array` to a file named `RecordingStimuli/stim_name.pickle`:
    ```
    [Tweaking]
    bool_recordstim = 1
