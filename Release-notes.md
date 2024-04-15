@@ -1,9 +1,19 @@
 ### 0.82beta - experimental and main branch merged
+* Thomas Zenkel, Jonathan Oesterle: With the following config changes the stimulus is written as a `numpy.array` to a file named `RecordingStimuli/stim_name.pickle`:
+   ```
+   [Tweaking]
+   bool_recordstim = 1
+   int_rec_f_downsample_x = 4
+   int_rec_f_downsample_t = 1
+   ```
+  Further changes:
+  - Changed `np.int` to `int` when initializing numpy.array (see [numpy deprecation notes](https://numpy.org/devdocs/release/1.20.0-notes.html#using-the-aliases-of-builtin-types-like-np-int-is-deprecated))
+  - Delete folder `Stimuli/New Stimuli`
+  - Update `.gitignore`
 * Small bug related to the newest `numpy` version removed
 * New installation procedure using `conda`
 
 ### 0.81beta - experimental branch
-
 * New command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
   * Only tested with a standard Arduino boards (UNO, Mini, Nano)
   * I changed the baud rate to 230400 to reduce latencies; this is reflected in the new Arduino code. Note that the previous script used a lower baud rate (115200)
