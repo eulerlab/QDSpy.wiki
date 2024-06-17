@@ -27,7 +27,7 @@ __Note:__ I tested different virtual environments for Python to keep the QDSpy i
 4. Install packages. 
    ```
    pip install pyqt5
-   pip install pyglet==1.4.10
+   pip install pyglet==1.5.7
    pip install moviepy
    conda install numpy
    conda install pywin32
