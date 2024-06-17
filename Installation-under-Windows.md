@@ -3,40 +3,52 @@ For a newer (quicker) installation procedure, see [below](https://github.com/eul
 
 ## Quick installation under Windows (beta)
 
-This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). The following instructions assume that you are using a fairly recent Anaconda distribution. The advantage of this installation procedure is that it uses a virtual (`conda`) environment and therefore should not touch your current Python installation.
+This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
-1. Clone the branch of choice to a new location on your drive:  
-   ```    
+__Note:__ I tested different virtual environments for Python to keep the QDSpy installation isolated from the system but none of these were really convincing. The following procedure works but still requires `pip` for some packages in a `conda` environment. 
+
+1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
+
+2. Clone the branch of choice to a new location on your drive:  
+   ```
    git clone https://github.com/eulerlab/QDSpy.git
    ```
-   or  
+   or    
    ```
    git clone -b experimental https://github.com/eulerlab/QDSpy.git
    ```
-2. Change into that folder and create a new conda environment using the `qdspy.yaml` file:
+3. Change into that folder, create a new conda environment, and activate it:
    ```
    cd qdspy
-   conda env create -f qdspy.yaml
-   ```
-3. To check if successful, run:
-   ```
-   conda env list
-   ```
-4. Activating this conda environment under Windows does not always work reliably. Therefore, run the "conda prompt" 
-   from your start menu and then go there back into your QDSpy folder.  
-
-5. In the conda prompt window, activate the conda environment and set the path to the new QDSpy folder. 
-   Remember to replace `c:\qdspy` by the path    to your QDSpy folder:
-   ```
+   conda create --name qdspy
    conda activate qdspy
-   conda develop 'c:\qdspy' 
    ```
 
-To remove the conda environment and start over, run:
-```
-conda deactivate
-conda env remove -n qdspy
-```
+4. Install packages. 
+   ```
+   pip install pyqt5
+   pip install pyglet==1.4.10
+   pip install moviepy
+   conda install numpy
+   conda install pywin32
+   conda install psutil 
+   conda install pyserial 
+   conda install hidapi
+   ```
+   If you don't care about the `conda` environment, you can also use the much quicker: 
+   ``` 
+   pip install -r requirements.txt
+   ```
+
+5. Make sure that Windows knows the variable `PYTHONPATH` set to your QDSpy folder.   
+To check, use:
+   ```
+   $env:PYTHONPATH
+   ```
+   To set the folder (e.g., for `c:\qdspy`), use:
+   ```
+   [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
+   ```
 
 ### Troubleshooting
 
