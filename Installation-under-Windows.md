@@ -30,6 +30,7 @@ __Note:__ I tested different virtual environments for Python to keep the QDSpy i
    conda install pip
    pip install pyglet==1.5.7
    pip install moviepy
+   pip install PyQt6
    conda install qt.py
    conda install numpy
    conda install pywin32
