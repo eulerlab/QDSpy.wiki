@@ -27,6 +27,7 @@ __Note:__ I tested different virtual environments for Python to keep the QDSpy i
 
 4. Install packages. 
    ```
+   conda install pip
    pip install pyglet==1.5.7
    pip install moviepy
    conda install qt.py
