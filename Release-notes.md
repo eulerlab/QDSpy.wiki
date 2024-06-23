@@ -13,11 +13,10 @@
 - `Graphics/renderer_opengl.py`  
    - Fixed a bug when using `pyglet` higher than v1.5.7
 
-### Open issues:
+#### Open issues:
   - Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
-### 0.90beta (June 2024) - experimental branch
-#### Fixed issues
+## 0.90beta (June 2024) - experimental branch
 * Spot probe tool works again
 * `movie_water.py` stimulus fixed and move error handling improved
 * Issues with Python v3.12 and `configparser` fixed
@@ -49,7 +48,7 @@
   - Reformatted (using Ruff)
   - Fixed a bug that prevented using the probe spot tool
 
-### 0.82beta - experimental and main branch merged
+## 0.82beta - experimental and main branch merged
 * 2024-04 | Thomas Zenkel, Jonathan Oesterle: With the following config changes the stimulus is written as a `numpy.array` to a file named `RecordingStimuli/stim_name.pickle`:
    ```
    [Tweaking]
@@ -64,7 +63,7 @@
 * Small bug related to the newest `numpy` version removed
 * New installation procedure using `conda`
 
-### 0.81beta - experimental branch
+## 0.81beta - experimental branch
 * New command `QDS.AwaitTTL()` added. When the script reaches this command, the execution will wait for a trigger. This currently only supports the Arduino as a digital I/O device. This is experimental, hence there are a few things to consider:
   * Only tested with a standard Arduino boards (UNO, Mini, Nano)
   * I changed the baud rate to 230400 to reduce latencies; this is reflected in the new Arduino code. Note that the previous script used a lower baud rate (115200)
@@ -72,13 +71,13 @@
   * Trigger-in is via pin 2, responding to a rising signal edge (which can be changed in the script, if needed)
   * One can connect an LED to pin 12; then the LED lights up when a trigger is detected.
 
-### 0.80beta
+## 0.80beta
 
 * Started to enable QDSpy running under Linux (work in progress)
 * Added a [shader example](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns) that shows how to deal with display aspect ratio
 * Started Wiki
 
-### 0.78beta
+## 0.78beta
 
 * Module ``Devices.lightcrafter`` now contains the essential API commands required to setup the pattern mode.
   For details and example scripts, see [`documentation`](http://qdspy.eulerlab.de/lightcrafter.html).
@@ -128,7 +127,7 @@
   parameters.
 * Small bug fix in the GUI.
 
-### v0.76beta
+## v0.76beta
 
 * 2017-08-13: Accelerated program start (i.e. on PCs with many cores) by simplifying communication between stimulation process
   and GUI, avoiding time-consuming sync manager and by communicating with integers instead of strings.
@@ -149,7 +148,7 @@
   your copy in parallel and change the parameters in the new file according to your previous settings. See see
   :doc:`inifile` for further details on the new parameters.
 
-### v0.75beta (April 2017)
+## v0.75beta (April 2017)
 
 * Bug fix: Problems with "ghost images" when playing more than one movie or video were fixed. Now movie/video objects that are restarted before the previous run was finished are first automatically stopped and ended. Also, movies/videos were also forwarded for no-duration scenes (e.g. a change in object colour), which led to changes in the movie/video frame rate. This should now be fixed as well.
 * Bug fix: The first command in a loop was ignored; this is fixed now.
@@ -182,7 +181,7 @@
   * When starting QDSpy the stimulus screen may sometimes go white; as soon as
     the first stimulus is presented, the screen behaves normal.
 
-### v0.74beta (March 2017)
+## v0.74beta (March 2017)
 
 * Added `hid.cp36-win_amd64.pyd` to ``.\Devices`` to enable ``hid`` under Python
   3.6 (comes with Anaconda version 4.3.x). This means that now QDSpy should
@@ -210,7 +209,7 @@
 * Documentation was updated and extended (including, for example, a detailed
   explanation of the parameters in ``QDSpy.ini``).
 
-### v0.73beta (January - February 2017)
+## v0.73beta (January - February 2017)
 
 * Installation instructions extended (2016-12-20 and 2017-01-18).
 * Dependencies changed from Qt4 to Qt5. The background is that many packages,
@@ -231,13 +230,13 @@
   files in a subfolder of the default stimulus folder.
 
 
-### v0.72 beta (August 2016)
+## v0.72 beta (August 2016)
 
 * Bug fix: GUI for adjusting LED currents now remains active after sending a
   change to the lighcrafter. "Refresh display info" button now works and LED
   status is updated after the automatic execution of ``__autorun.pickle``.
 
-### v0.71 beta (July 2016)
+## v0.71 beta (July 2016)
 
 * **Videos (AVI containers) now work** except for the rotation parameter, which uses
   a corner instead of the centre. The commands are `DefObj_Video()`, `Start_Video()`
@@ -254,7 +253,7 @@
   * Duration of stimulus is shown.
   * Minor fixes.
 
-### v0.70 beta (July 2016)
+## v0.70 beta (July 2016)
 
 * Now reports GLSL version
 * Fixed error when QDSpy GUI does not find a compiled `__autorun`.
@@ -311,7 +310,7 @@
   The default for the configuration file is now `bool_use_digitalio = False`.
 
 
-### v0.6 beta (April 2016)
+## v0.6 beta (April 2016)
 
 * Bug fixes
 * Added `DefObj_Video()`, `Start_Video()` and `GetVideoParamters()` commands.
@@ -328,7 +327,7 @@
   frame of the sequence.
 
 
-### v0.5 beta (December 2015)
+## v0.5 beta (December 2015)
 
 * Bug fixes
 * Documentation updated
@@ -341,7 +340,7 @@
   tags for the data analysis.
 
 
-### v0.4 alpha (November 2015)
+## v0.4 alpha (November 2015)
 
 * Migrated to Python 3.4.3
 * Added GUI
@@ -352,11 +351,11 @@
   ("SINE_WAVE_GRATING_MIX").
 
 
-### v0.3 alpha (March 2015)
+## v0.3 alpha (March 2015)
 
 * Minor bug fixes
 * Fixed transparency of objects (works now)
 
-### v0.2 alpha (before 2015)
+## v0.2 alpha (before 2015)
 
 * Basic functionality, proof of concept
