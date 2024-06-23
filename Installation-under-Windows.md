@@ -1,9 +1,8 @@
-For detailed instructions, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
-For a newer (quicker) installation procedure, see [below](https://github.com/eulerlab/QDSpy/wiki/Installation#new-quicker-installation-beta).
+These are the latest instructions for the QDSpy installation under Windows 11.  
+For more details, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
+For installation instructions under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
-## Installation under Windows (latest instructions)
-
-This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
+## Installation under Windows 11
 
 __Note:__ _I tested different virtual environments for Python to keep the QDSpy installation isolated from the system but none of these were really convincing. The following procedure works but still requires `pip` for some packages in a `conda` environment._ 
 
