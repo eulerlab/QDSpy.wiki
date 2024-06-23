@@ -14,7 +14,8 @@
    - Fixed a bug when using `pyglet` higher than v1.5.7
 
 #### Open issues:
-  - Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
+- Error message `QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."` appears when starting QDSpy. It appears to result from some interaction between `pyglet` and `PyQt6` but seems to have no consequences.
+- Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
 ## 0.90beta (June 2024) - experimental branch
 * Spot probe tool works again
