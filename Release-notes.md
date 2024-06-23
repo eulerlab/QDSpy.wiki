@@ -1,4 +1,4 @@
-## 0.91beta (June 2024) - experimental branch (ONGOING)
+## 0.91beta (June 2024) - experimental branch (ongoing)
 - Now works with the latest release of `pyglet` version 1 (v.1.5.29)
 - GUI migrated to `PyQt6`  
 
@@ -92,7 +92,7 @@
   code that configures the lightcrafter is just directly executed. Executing these scripts from QDSpy GUI is
   the same as running them from a shell.
 
-### v0.77beta (August 2019)
+## v0.77beta (August 2019)
 
 * `pyglet` 1.4 is out and there were some changes to the API. Now, QDSpy should be compatible to all `pyglet`
    versions (>= 1.3.x).
