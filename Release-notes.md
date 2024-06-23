@@ -1,4 +1,4 @@
-### 0.91beta (June 2024) - experimental branch (ONGOING)
+## 0.91beta (June 2024) - experimental branch (ONGOING)
 - Now works with the latest release of `pyglet` version 1 (v.1.5.29)
 - GUI migrated to `PyQt6`  
 
