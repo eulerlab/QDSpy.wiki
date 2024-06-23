@@ -5,9 +5,9 @@ For a newer (quicker) installation procedure, see [below](https://github.com/eul
 
 This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
-__Note:__ I tested different virtual environments for Python to keep the QDSpy installation isolated from the system but none of these were really convincing. The following procedure works but still requires `pip` for some packages in a `conda` environment. 
+__Note:__ _I tested different virtual environments for Python to keep the QDSpy installation isolated from the system but none of these were really convincing. The following procedure works but still requires `pip` for some packages in a `conda` environment._ 
 
-__Note:__ With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly.
+__Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
 
 1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
 
