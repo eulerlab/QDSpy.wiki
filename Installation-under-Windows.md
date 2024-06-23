@@ -1,7 +1,7 @@
 For detailed instructions, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
 For a newer (quicker) installation procedure, see [below](https://github.com/eulerlab/QDSpy/wiki/Installation#new-quicker-installation-beta).
 
-## Quick installation under Windows (beta)
+## Installation under Windows (latest instructions)
 
 This is for Windows only; for instructions how to experimentally (!) install QDSpy under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
