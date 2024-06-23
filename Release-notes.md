@@ -1,9 +1,9 @@
 ### 0.91beta (June 2024) - experimental branch (ONGOING)
-#### Fixed issues
+##### Fixed issues
 - Now works with the latest release of `pyglet` version 1 (v.1.5.29)
 - GUI migrated ot `PyQt6`
 
-### Changes:
+#### Changes:
 - `QDSpy_GUI_main.py`, `QDSpy_GUI_main.ui`, `QDSpy_GUI_support.py`  
   - Migrated to `PyQt6`  
 - `QDSpy_global.py`   
