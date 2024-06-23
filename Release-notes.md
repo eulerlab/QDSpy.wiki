@@ -2,7 +2,7 @@
 - Now works with the latest release of `pyglet` version 1 (v.1.5.29)
 - GUI migrated ot `PyQt6`
 
-__Changes:__
+_Changes:_
 - `QDSpy_GUI_main.py`, `QDSpy_GUI_main.ui`, `QDSpy_GUI_support.py`  
   - Migrated to `PyQt6`  
 - `QDSpy_global.py`   
