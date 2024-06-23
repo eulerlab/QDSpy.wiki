@@ -57,7 +57,4 @@ To check, use:
 
 ### Troubleshooting
 
-- In case `PyQt5` does not load (e.g., `ImportError: DLL load failed while importing QtWidgets [...]`), try reinstalling `PyQt5` from within the conda environment with pip3:  
-  ```
-  pip3 install PyQt5 --user --ignore-installed
-  ```
+- In case installing a package with `conda` does not work, try `pip` instead (see note above).
