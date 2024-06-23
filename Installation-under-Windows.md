@@ -32,7 +32,6 @@ __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (curr
    pip install pyglet==1.5.29
    pip install moviepy
    pip install PyQt6
-   conda install qt.py
    conda install numpy
    conda install pywin32
    conda install psutil 
