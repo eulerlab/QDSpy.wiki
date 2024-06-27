@@ -1,20 +1,20 @@
-- [Installation on a Raspberry Pi 4]()
+- [Installation on a Raspberry Pi 4/5]()
 - [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
 
-### Installation on a Raspberry Pi 4
+### Installation on a Raspberry Pi 4/5
 
-The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is assumed that:
+The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is currently being adapted to a Raspberry Pi 5 running "Raspberry Pi OS with desktop" (64-bit May 2024 release), therefore, these instructions may change.
 
-- the hostname is `raspberrypi`, 
+- the hostname is `rpi5qdspy`, 
 - with a user `qdspy` and the password being `Rabbit`. 
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
 - The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`).
 
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
-1. Start by creating a new Python environment in the `home` directory and activate the enviromnent:
+1. Start by creating a new Python environment in the `home` directory and activate the environment:
 
     ```
     cd ~
@@ -37,7 +37,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     sudo apt install libhidapi-hidraw0
     sudo apt install libhidapi-libusb0
     pip install hidapi hid
-    pip install pyglet==1.4.10
+    pip install pyglet==1.5.29
     pip install moviepy psutil pyserial
     pip install pyopengl
     ```
@@ -69,7 +69,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     ````
     Start a test stimulus:
     ``` 
-    python Stimulus/RGC_BWNoise_2.py
+    python Stimuli/RGC_BWNoise_2.py
     ```
 
 ### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
@@ -84,7 +84,7 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
 
 2. Modify `boot/config.txt` according to the LCr manual; a tested configuration file is also available [here](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/config.txt). 
 
-3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-22`) and change `i2c.py` accordingly.
+3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-11`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
 
 4. Configure LCr for parallel mode, basically making it a display that the Raspberry Pi can use.
     ```
@@ -93,12 +93,17 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
     export DISPLAY=:0
     python Devices/dldcr230/init_parallel_mode.py
     ```
-    Now the Raspbian desktop should be visible.
+    Now the Desktop should be visible.
+    (__This is where it currently fails with the RPi 5 ...__)
 
 4. Run a stimulus
     ```
-    python Stimulus/RGC_BWNoise_2.py
+    python Stimuli/RGC_BWNoise_2.py
     ``` 
+
+### Trouble-shooting
+
+- If the projector continues to reboot, make sure that the power supply provides at least 4 A (as given in the manual). Also, it may help to increase the supply voltage to 5.5 V (do at your own risk!).
 
 ### Current issues
 
