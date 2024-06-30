@@ -37,7 +37,6 @@ __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (curr
    conda install psutil 
    conda install pyserial 
    conda install hidapi
-   conda install ffmpeg-python
    conda instal pygame
    ```
    If you don't care about the `conda` environment, you can also use the much quicker: 
