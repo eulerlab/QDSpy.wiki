@@ -40,6 +40,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     pip install pyglet==1.5.29
     pip install moviepy psutil pyserial
     pip install pyopengl
+    pip install pygame
     ```
 
 4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
