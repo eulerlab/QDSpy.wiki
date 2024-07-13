@@ -1,4 +1,4 @@
-## 0.91beta (June 2024) - experimental branch (ongoing)
+## 0.91beta (July 2024) - experimental branch (ongoing)
 - Now works with the latest release of `pyglet` version 1 (v.1.5.29)
 - GUI migrated to `PyQt6`, now supporting dark mode.
 - Progress shown in status bar during stimulus presentation.
@@ -6,6 +6,8 @@
 - More modules reformatted using `ruff`.
 
 #### Changes:
+- Fixed finding shader files when run from the command line
+- Running stimuli from the command line (w/o GUI) fixed
 - Additional dependency: `pygame`
 - `Graphics/sounds.py` w/ folder `Sounds` now supports audio signals.
 - `QDSpy_GUI_main.py`, `QDSpy_GUI_main.ui`, `QDSpy_GUI_support.py`
@@ -19,7 +21,7 @@
   - Fixed a bug when using `pyglet` higher than v1.5.7
 
 #### Open issues:
-- Running stimuli from the command line (w/o GUI) does not work currently.
+- Linux version: Cannot abort qith `Q`
 - Error message `QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."` appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.x and `PyQt6` but seems to have no consequences. With `pyglet` v1.4.x the error is gone.
 - Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
