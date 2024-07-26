@@ -83,7 +83,7 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
 
 1. Use the provided ribbon cable to set up the connection between the LCr and the RPi 4 as described in the LCr's manual ([dlpu103a.pdf](https://www.ti.com/lit/pdf/dlpu103)).
 
-2. Modify `boot/firmware/config.txt` according to the LCr manual; a tested configuration file is also available [here](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/config.txt). 
+2. Modify `boot/config.txt` (or `boot/firmware/config.txt` for later OS versions) according to the LCr manual; a tested configuration file is also available [here](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/config.txt). 
 
 3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-11`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
 
