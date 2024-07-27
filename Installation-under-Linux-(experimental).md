@@ -1,7 +1,7 @@
 - [Installation on a Raspberry Pi 4/5]()
 - [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
-- [Github notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#github-notes)
+- [Notes to myself](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-to-myself)
 
 ### Installation on a Raspberry Pi 4/5
 
@@ -112,8 +112,44 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
 - `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
 - So far no GUI
 
+## Notes to myself
 
-### GitHub notes (a reminder to myself ...)
+### Use remote SFTP to work on the RPi from Visual Studio Code
+
+1. Ìnstructions on the RPi side were based on [this](https://pimylifeup.com/raspberry-pi-ftp/):
+   ```
+   sudo apt install vsftpd
+   sudo nano /etc/vsftpd.conf
+   ```
+   Change the configuration settings to:
+   ```
+   anonymous_enable=NO
+   local_enable=YES
+   write_enable=YES
+   local_umask=022
+   chroot_local_user=YES
+   user_sub_token=$USER
+   local_root=/home/$USER
+   ```
+
+2. Start FTP server with:
+   ```
+   sudo service vsftpd restart
+   ```
+
+3. In Visual Studio Code, install the `Remote FS` extension and add the following configuration. Make sure that you use the IP address of your RPi and change `"username"` and `"rootPath"` if your installation is different from what is described above.
+   ```
+   "remotefs.remote": {
+      "dev": {
+      "scheme": "sftp",
+      "host": "172.20.10.2",
+      "username": "qdspy",
+      "rootPath": "/home/qdspy/QDSpy"
+      }
+   }
+   ```
+
+### GitHub
 
 If the repository was cloned using HTTPS, it is recommended to use GitHub CLI for managing credentials. To install `gh`, go [here](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Then authenticate to Git using `gh auth login` and follow the instructions.
 
