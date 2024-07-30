@@ -64,11 +64,9 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     ```
     source qdspy/bin/activate
     cd QDSpy
-    ```
-    If you are in a remote SSH shell, make sure that a display for the QDSpy stimulus window is known (unless you added it already to the `.bashrc` file, see above):
-    ```
     export DISPLAY=:0
-    ````
+    ```
+    The `export DISPLAY=:0` is only needed if you are in a remote SSH shell and if the command is not already included in the `.bashrc` file (see above).  
     Start a test stimulus:
     ``` 
     python Stimuli/noise_colored1.py
