@@ -2,11 +2,11 @@
 - Being able to save the background color explicitly in the `.pickle` file.
 
 ## Open issues
-- Linux version: Cannot abort with `Q`
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used.- Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 - Gamma LUT functionality does not work reliably. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 
 ## 0.91beta (July 2024) - experimental branch (ongoing)
+- Linux: When using 64-bit Raspbian (bullseye), `q` to exit the program works
 - Now works with a newer release of `pyglet` version 1 (v1.5.5 instead of v1.4.x). Note that higher versions are still not supported; see also "Open issues" below.
 - GUI migrated to `PyQt6`, now supporting dark mode.
 - Progress shown in status bar during stimulus presentation.
