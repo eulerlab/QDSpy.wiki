@@ -1,11 +1,11 @@
-- [Installation on a Raspberry Pi 4/5]()
+- [Installation on a Raspberry Pi 4B]()
 - [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Notes to myself](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-to-myself)
 
-### Installation on a Raspberry Pi 4/5
+### Installation on a Raspberry Pi 4B
 
-The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Raspbian (bullseye). It is currently being adapted to a Raspberry Pi 5 running "Raspberry Pi OS with desktop" (64-bit May 2024 release), therefore, these instructions may change.
+The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Raspbian (bullseye). It is currently being adapted to a Raspberry Pi 5 running 64-bit Raspbian (bookworm), therefore, these instructions may change.
 
 - the hostname is `rpi5qdspy`, 
 - with a user `qdspy` and the password being `Rabbit`. 
@@ -18,7 +18,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
 
     ```
     cd ~
-    python3 -m venv qdspy
+    python -m venv qdspy
     source qdspy/bin/activate
     ```
 2. Make sure that `pip` is up to date and clone the experimental branch of QDSpy:
@@ -54,6 +54,7 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     export PATH
     PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
     export PYTHONPATH
+    export DISPLAY=:0
     ```
     ... and reboot.
 
@@ -64,14 +65,36 @@ The following procedure was tested on a Raspberry Pi 4 (4 GB) running 32-bit Ras
     source qdspy/bin/activate
     cd QDSpy
     ```
-    If you are in a remote SSH shell, make sure that a display for the QDSpy stimulus window is known:
+    If you are in a remote SSH shell, make sure that a display for the QDSpy stimulus window is known (unless you added it already to the `.bashrc` file, see above):
     ```
     export DISPLAY=:0
     ````
     Start a test stimulus:
     ``` 
-    python Stimuli/RGC_BWNoise_2.py
+    python Stimuli/noise_colored1.py
     ```
+
+6. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
+   To direct the stimulus window as fullscreen to display #0, change in section `[Stage]`:
+   ```
+   int_screen_width_pix = 0
+   int_screen_index = 0
+   ```
+   To enable the use of movies (which are treated as textures), change in section `[Tweaking]`:
+   ```
+   bool_use3dtextures = 1
+   ```
+
+7. To display a grating on the desktop and remove the trash bin symbol, open the desktop configuration file:
+   ```
+   sudo nano /etc/xdg/pcmanfm/LXDE-pi/desktop-items-0.conf
+   ```
+   ... and change the following lines:
+   ```
+   wallpaper_mode=stretch
+   wallpaper=/home/qdspy/QDSpy/grating.jpg
+   show_trash=0
+   ```
 
 ### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
 
@@ -99,7 +122,7 @@ A video of a test using a remote SSH shell (from a Windows PC) is available [her
 
 4. Run a stimulus
     ```
-    python Stimuli/RGC_BWNoise_2.py
+    python Stimuli/noise_colored1.py
     ``` 
 
 ### Trouble-shooting
