@@ -182,3 +182,119 @@ git add .
 git commit -m "what has changed"
 git push origin experimental
 ``` 
+
+### DPI timing w/ bookworm
+
+#### For standard display:
+```
+# Enable DRM VC4 V3D driver
+# (for standard display)
+dtoverlay=vc4-kms-v3d
+max_framebuffers=2
+```
+
+#### For DLP w/ bullseye:
+```
+hdmi_force_hotplug=1
+hdmi_group=2
+hdmi_mode=82
+config_hdmi_boost=4
+
+# Configure I2C on GPIO Pins #22 and #23
+dtoverlay=i2c-gpio,i2c-gpio_sda=23,i2c_gpio_scl=22,i2c_gpio_delay_us=2
+
+# Configure DPI on GPIO Pins #0 through #21
+gpio=0=op
+gpio=0=pn
+gpio=1-27=ip
+gpio=1-27=pn
+
+# Enable DPI18 Overlay
+enable_dpi_lcd=1
+display_default_lcd=1
+dpi_group=2
+dpi_mode=87
+
+# Configure DPI Video Timings
+# RGB 666 CFG 1 (MODE 5)
+dpi_output_format=458773 
+
+# 58 Hz Timings (Low-End Spec)
+# Works at GPIO DRIVE 5-7
+hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
+```
+
+#### New timing w/ bookworm:
+
+hdmi_timings=
+[h_active_pixels] 1920 -> hactive, Horizontal active pixels
+[h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low
+[h_front_porch] 20 -> hfp, Horizontal front porch
+[h_sync_pulse] 10 -> hsync, Horizontal sync pulse width
+[h_back_porch] 10 -> hbp, Horizontal back porch
+[v_active_lines] 1080 -> vactive, Vertical active lines
+[v_sync_polarity] 0 -> vsync-invert, Vertical sync active low
+[v_front_porch] 10 -> vfp, Vertical front porch
+[v_sync_pulse] 10 -> vsync, Vertical sync pulse width
+[v_back_porch] 10 -> vbp, Vertical back porch
+[v_sync_offset_a] 0
+[v_sync_offset_b] 0
+[pixel_rep] 0
+[frame_rate] 58
+[interlaced] 0
+[pixel_freq] 125000000 -> clock-frequency, Display clock frequency (Hz)
+[aspect_ratio] 3
+
+[-] -> width-mm, Define the screen width in mm
+[-] -> height-mm, Define the screen height in mm
+[-] -> de-invert, Data Enable active low
+[-] -> pixclk-invert, Negative edge pixel clock
+
+
+```
+dpi_timings=<hactive> <h_sync_polarity> <hfp> <hsync> <hbp> <vactive>
+<v_sync_polarity> <vfp> <vsync> <vbp> <n/a> <n/a> <n/a> <n/a> <n/a> <clockfrequency> <n/a>
+```
+
+```
+dtoverlay=vc4-kms-dpi-generic
+dtparam=hactive=1920,hfp=20,hsync=10,hbp=10
+dtparam=vactive=1080,vfp=10,vsync=10,vbp=10
+dtparam=clock-frequency=125000000
+
+dtparam=hsync-invert,vsync-invert,de-invert
+dtparam=rgb666-padhi
+```
+
+```
+# Configure DPI Video Timings
+# RGB 666 CFG 1 (MODE 5)
+dpi_output_format=458773 
+-> dec 458773 = 0x70015 = 0b00_1_11_0_0_00_00_0_0_0001_0101
+                                              9 8 7  4 3  0   
+```
+ 0-3   output format
+ 4-7   RGB order
+(8     output enable mode)
+ 9     invert pixel clock
+10,11  -
+(12,13 hsync/vsync disabled)
+(14    output enable disable)
+15     -
+16,17  hsync/vsync polarity 
+18     output enable invert
+19-12  -
+```
+
+Not yet used?
+```
+[h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low
+[v_sync_polarity] 0 -> vsync-invert, Vertical sync active low
+[v_sync_offset_a] 0
+[v_sync_offset_b] 0
+[pixel_rep] 0
+[frame_rate] 58
+[interlaced] 0
+[aspect_ratio] 3
+```
+
