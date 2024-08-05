@@ -226,29 +226,28 @@ hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
 
 #### New timing w/ bookworm:
 
-hdmi_timings=
-[h_active_pixels] 1920 -> hactive, Horizontal active pixels
-[h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low
-[h_front_porch] 20 -> hfp, Horizontal front porch
-[h_sync_pulse] 10 -> hsync, Horizontal sync pulse width
-[h_back_porch] 10 -> hbp, Horizontal back porch
-[v_active_lines] 1080 -> vactive, Vertical active lines
-[v_sync_polarity] 0 -> vsync-invert, Vertical sync active low
-[v_front_porch] 10 -> vfp, Vertical front porch
-[v_sync_pulse] 10 -> vsync, Vertical sync pulse width
-[v_back_porch] 10 -> vbp, Vertical back porch
-[v_sync_offset_a] 0
-[v_sync_offset_b] 0
-[pixel_rep] 0
-[frame_rate] 58
-[interlaced] 0
-[pixel_freq] 125000000 -> clock-frequency, Display clock frequency (Hz)
-[aspect_ratio] 3
-
-[-] -> width-mm, Define the screen width in mm
-[-] -> height-mm, Define the screen height in mm
-[-] -> de-invert, Data Enable active low
-[-] -> pixclk-invert, Negative edge pixel clock
+hdmi_timings=    
+[h_active_pixels] 1920 -> hactive, Horizontal active pixels  
+[h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low  
+[h_front_porch] 20 -> hfp, Horizontal front porch  
+[h_sync_pulse] 10 -> hsync, Horizontal sync pulse width  
+[h_back_porch] 10 -> hbp, Horizontal back porch    
+[v_active_lines] 1080 -> vactive, Vertical active lines  
+[v_sync_polarity] 0 -> vsync-invert, Vertical sync active low  
+[v_front_porch] 10 -> vfp, Vertical front porch  
+[v_sync_pulse] 10 -> vsync, Vertical sync pulse width  
+[v_back_porch] 10 -> vbp, Vertical back porch  
+[v_sync_offset_a] 0    
+[v_sync_offset_b] 0  
+[pixel_rep] 0  
+[frame_rate] 58  
+[interlaced] 0  
+[pixel_freq] 125000000 -> clock-frequency, Display clock frequency (Hz)  
+[aspect_ratio] 3  
+[-] -> width-mm, Define the screen width in mm  
+[-] -> height-mm, Define the screen height in mm  
+[-] -> de-invert, Data Enable active low    
+[-] -> pixclk-invert, Negative edge pixel clock  
 
 
 ```
