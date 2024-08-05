@@ -262,23 +262,24 @@ dtparam=vactive=1080,vfp=10,vsync=10,vbp=10
 dtparam=clock-frequency=125000000
 
 dtparam=hsync-invert,vsync-invert,de-invert
-dtparam=rgb666-padhi
+dtparam=rgb666
 ```
 
 ```
 # Configure DPI Video Timings
 # RGB 666 CFG 1 (MODE 5)
-dpi_output_format=458773
- 
+dpi_output_format=458773  
+-> dec 458773 = 0x70015 = 0b00_1_11_0_0_00_00_0_0_0001_0101  
+                                              9 8 7  4 3  0   
+-> 
+dtparam=hsync-invert,vsync-invert,pixclk-invert
+dtparam=rgb666
+
 (other example!!)         0b   1_11_1_1_11_00_1_0_0001_0110  
 ->
 dtparam=hsync-invert,vsync-invert,pixclk-invert
 dtparam=rgb666-padhi
-
--> dec 458773 = 0x70015 = 0b00_1_11_0_0_00_00_0_0_0001_0101  
-                                              9 8 7  4 3  0   
-other example:
-                          0b11_1_11_1_1001000010110
+```
 ```
  0-3   output format
  4-7   RGB order
