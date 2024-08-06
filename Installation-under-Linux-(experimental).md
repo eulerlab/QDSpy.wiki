@@ -183,17 +183,10 @@ git commit -m "what has changed"
 git push origin experimental
 ``` 
 
-### DPI timing w/ bookworm
+### DPI timing with the DLP230NP EVM
 
-#### For standard display:
-```
-# Enable DRM VC4 V3D driver
-# (for standard display)
-dtoverlay=vc4-kms-v3d
-max_framebuffers=2
-```
+#### Raspberry Pi configuration (`/boot/config.txt`) for bullseye
 
-#### For DLP w/ bullseye:
 ```
 hdmi_force_hotplug=1
 hdmi_group=2
@@ -224,8 +217,14 @@ dpi_output_format=458773
 hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
 ```
 
-#### New timing w/ bookworm:
+#### Raspberry Pi configuration (`/boot/config.txt`) for bookworm
 
+Currently not working. The DLP is not recognized / fully configured as a display. Possible reasons:
+- TI recommends increasing the driving current of the pins; not easily done in bookwork (at least, from what I saw)
+- Two option(`output enable disable`, `output enable mode` used to configure the DLP are not supported by the KVM driver (for details, see [here](https://pip.raspberrypi.com/categories/685-whitepapers-app-notes/documents/RP-003471-WP/Using-a-DPI-display.pdf).
+
+Translation of bullseye parameters to bookworm so far:
+```
 hdmi_timings=    
 [h_active_pixels] 1920 -> hactive, Horizontal active pixels  
 [h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low  
@@ -248,7 +247,7 @@ hdmi_timings=
 [-] -> height-mm, Define the screen height in mm  
 [-] -> de-invert, Data Enable active low    
 [-] -> pixclk-invert, Negative edge pixel clock  
-
+``` 
 
 ```
 dpi_timings=<hactive> <h_sync_polarity> <hfp> <hsync> <hbp> <vactive>
@@ -272,15 +271,10 @@ dpi_output_format=458773
 -> dec 458773 = 0x70015 = 0b00_1_11_0_0_00_00_0_0_0001_0101  
                                               9 8 7  4 3  0   
 -> 
-dtparam=hsync-invert,vsync-invert,pixclk-invert
+dtparam=hsync-invert,vsync-invert,de-invert
 dtparam=rgb666
 
-(other example!!)         0b   1_11_1_1_11_00_1_0_0001_0110  
-->
-dtparam=hsync-invert,vsync-invert,pixclk-invert
-dtparam=rgb666-padhi
-```
-```
+based on:
  0-3   output format
  4-7   RGB order
 (8     output enable mode)
@@ -293,16 +287,3 @@ dtparam=rgb666-padhi
 18     output enable invert
 19-12  -
 ```
-
-Not yet used?
-```
-[h_sync_polarity] 0 -> hsync-invert, Horizontal sync active low
-[v_sync_polarity] 0 -> vsync-invert, Vertical sync active low
-[v_sync_offset_a] 0
-[v_sync_offset_b] 0
-[pixel_rep] 0
-[frame_rate] 58
-[interlaced] 0
-[aspect_ratio] 3
-```
-
