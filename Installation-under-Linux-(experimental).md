@@ -41,6 +41,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     pip install moviepy psutil pyserial
     pip install pyopengl
     pip install pygame
+    pip install lgpio
     pip install gpiozero
     ```
 
