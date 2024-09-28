@@ -17,11 +17,9 @@ The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("boo
 
 ...
 
-Abb. 2.2 - Zusammenbau   | 
+Fig. 1 - Connecting board   | 
 :--|
-[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png) | 
-
-> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
+[<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg) | 
 
 <br>
 
