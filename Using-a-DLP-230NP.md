@@ -1,108 +1,20 @@
-- [Installation on a Raspberry Pi 4B]()
-- [Using QDSpy to display stimuli on a TI DLP® LightCrafter™ Display 230NP](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#using-qdspy-to-display-stimuli-on-a-ti-dlp-lightcrafter-display-230np)
-- [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
-- [Notes to myself](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-to-myself)
+These instructions enable using QDSpy installed on an RPi to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM). To this end, RPi and DLP need to be connected via their pin headers and the configuration of the RPi has to be adjusted to send a video signal via the pin header. A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
 
-### Installation on a Raspberry Pi 4B
-
-The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Raspbian (bullseye). It is currently being adapted to a Raspberry Pi 5 running 64-bit Raspbian (bookworm), therefore, these instructions may change.
-
-- the hostname is `rpi5qdspy`, 
-- with a user `qdspy` and the password being `Rabbit`. 
-- SSH and I2C must be enabled; bluetooth should be off if not needed.
-- The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`).
-
-> NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
-
-1. Start by creating a new Python environment in the `home` directory and activate the environment:
-
-    ```
-    cd ~
-    python -m venv qdspy
-    source qdspy/bin/activate
-    ```
-2. Make sure that `pip` is up to date and clone the experimental branch of QDSpy:
-
-    ```
-    pip install --upgrade pip
-    git clone -b experimental https://github.com/eulerlab/QDSpy.git
-    ```
-
-3. Install required packages:
-    
-    ``` 
-    sudo apt-get install libatlas-base-dev
-    pip install --upgrade numpy
-    sudo apt-get install mesa-utils
-    sudo apt install libhidapi-hidraw0
-    sudo apt install libhidapi-libusb0
-    pip install hidapi hid
-    pip install pyglet==1.5.29
-    pip install moviepy psutil pyserial
-    pip install pyopengl
-    pip install pygame
-    pip install lgpio
-    pip install gpiozero
-    ```
-
-4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
-
-    ```
-    sudo nano ~/.bashrc
-    ```
-    Add the following lines at the end:
-    ```
-    PATH="${PATH}:/home/qdspy/QDSpy"
-    export PATH
-    PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
-    export PYTHONPATH
-    export DISPLAY=:0
-    ```
-    ... and reboot.
-
-5. Test the installation
-
-    After the reboot, re-activate the Python environment and change into the `QDSpy` folder: 
-    ```
-    source qdspy/bin/activate
-    cd QDSpy
-    export DISPLAY=:0
-    ```
-    The `export DISPLAY=:0` is only needed if you are in a remote SSH shell and if the command is not already included in the `.bashrc` file (see above).  
-    Start a test stimulus:
-    ``` 
-    python Stimuli/noise_colored1.py
-    ```
-
-6. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
-   To direct the stimulus window as fullscreen to display #0, change in section `[Stage]`:
-   ```
-   int_screen_width_pix = 0
-   int_screen_index = 0
-   ```
-   To enable the use of movies (which are treated as textures), change in section `[Tweaking]`:
-   ```
-   bool_use3dtextures = 1
-   ```
-
-7. To display a grating on the desktop and remove the trash bin symbol, open the desktop configuration file:
-   ```
-   sudo nano /etc/xdg/pcmanfm/LXDE-pi/desktop-items-0.conf
-   ```
-   ... and change the following lines:
-   ```
-   wallpaper_mode=stretch
-   wallpaper=/home/qdspy/QDSpy/grating.jpg
-   show_trash=0
-   ```
-
-### Using QDSpy to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM)
-
-A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
+> NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
 
 > DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
-> NOTE: _Other than described in the manual, the LCr seems to need more that 5 V; in my hands 5.5 V were needed to run it reliable (keep it from rebooting)._
+- [Connecting the RPi4 with a DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#Connecting-the-RPi-4B-with-a-DLP-230NP)
+- ...
+
+### Connecting the RPi 4B with a DLP 230NP
+
+The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("bookworm") has been successfully installed (see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental))).
+
+> NOTE: _Other than described in the manual, the LCr requires more that 5 V; in our hands 5.5 V were needed to run it reliable (that is, keeping it from rebooting). An adjustable lab power supply can be used for testing. Eventually, however, one should use the power supply recommended by TI in the [DLP 230NP's user manual](https://www.ti.com/lit/pdf/dlpu103)._
+
+...
+
 
 1. Use the provided ribbon cable to set up the connection between the LCr and the RPi 4 as described in the LCr's manual ([dlpu103a.pdf](https://www.ti.com/lit/pdf/dlpu103)).
 
