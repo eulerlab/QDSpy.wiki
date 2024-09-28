@@ -2,9 +2,6 @@ These instructions enable using QDSpy installed on an RPi to display stimuli on 
 
 To this end, RPi and DLP need to be connected via their pin headers and the configuration of the RPi has to be adjusted to send a video signal via the pin header. A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
 
-> NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
-
-
 > [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png) DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
 - [Connecting the RPi4 with a DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#Connecting-the-RPi-4B-with-a-DLP-230NP)
@@ -13,6 +10,8 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 ### Connecting the RPi 4B with a DLP 230NP
 
 The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("bookworm") has been successfully installed using the instructions provided [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)).
+
+> NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
 
 > NOTE: _Other than described in the manual, the LCr requires more that 5 V; in our hands 5.5 V were needed to run it reliable (that is, keeping it from rebooting). An adjustable lab power supply can be used for testing. Eventually, however, one should use the power supply recommended by TI in the [DLP 230NP's user manual](https://www.ti.com/lit/pdf/dlpu103)._
 
