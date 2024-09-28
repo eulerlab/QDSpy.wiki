@@ -1,8 +1,8 @@
-- [Installation on a Raspberry Pi 4B]()
+- [Installation on a Raspberry Pi 4B](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#Installation-on-a-Raspberry-Pi-4B)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
-- [Notes to myself](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-to-myself)
+- [Notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes)
 
-### Installation on a Raspberry Pi 4B
+## Installation on a Raspberry Pi 4B
 
 The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Raspbian (bookworm). It is currently being adapted to a Raspberry Pi 5, therefore, these instructions may change in the future. For the installation, we assume that:
 
@@ -96,7 +96,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
    show_trash=0
    ```
 
-### Current issues
+## Current issues
 
 - `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
 - So far no GUI
