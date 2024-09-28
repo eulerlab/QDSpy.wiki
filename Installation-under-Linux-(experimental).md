@@ -97,9 +97,10 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
    ```
 
 ## Current issues
+For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
 
 - `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
-- So far no GUI
+- No GUI under Linux
 
 ## Notes
 
