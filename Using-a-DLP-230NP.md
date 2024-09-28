@@ -11,7 +11,7 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 
 ### Connecting the RPi 4B with a DLP 230NP
 
-The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("bookworm") has been successfully installed (see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental))).
+The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("bookworm") has been successfully installed using the instructions provided [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)).
 
 > NOTE: _Other than described in the manual, the LCr requires more that 5 V; in our hands 5.5 V were needed to run it reliable (that is, keeping it from rebooting). An adjustable lab power supply can be used for testing. Eventually, however, one should use the power supply recommended by TI in the [DLP 230NP's user manual](https://www.ti.com/lit/pdf/dlpu103)._
 
