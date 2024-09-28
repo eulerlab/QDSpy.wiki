@@ -1,4 +1,6 @@
-These instructions enable using QDSpy installed on an RPi to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM). To this end, RPi and DLP need to be connected via their pin headers and the configuration of the RPi has to be adjusted to send a video signal via the pin header. A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
+These instructions enable using QDSpy installed on an RPi to display stimuli on a [TI DLP® LightCrafter™ Display 230NP](https://www.ti.com/tool/DLPDLCR230NPEVM). 
+
+To this end, RPi and DLP need to be connected via their pin headers and the configuration of the RPi has to be adjusted to send a video signal via the pin header. A video of a test using a remote SSH shell (from a Windows PC) is available [here](https://www.youtube.com/watch?v=UVDrtV2O6U0).
 
 > NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
 
