@@ -65,61 +65,8 @@ Fig. 3.2 - Connector board mounted on RPi and DLP  |
 
 - If the projector continues to reboot, make sure that the power supply provides at least 4 A (as given in the manual). Also, it may help to increase the supply voltage to 5.5 V (do at your own risk!).
 
-### Current issues
 
-- Use of shaders unclear ...
-- `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
-- So far no GUI
 
-## Notes to myself
-
-### Use remote SFTP to work on the RPi from Visual Studio Code
-
-1. Ìnstructions on the RPi side were based on [this](https://pimylifeup.com/raspberry-pi-ftp/):
-   ```
-   sudo apt install vsftpd
-   sudo nano /etc/vsftpd.conf
-   ```
-   Change the configuration settings to:
-   ```
-   anonymous_enable=NO
-   local_enable=YES
-   write_enable=YES
-   local_umask=022
-   chroot_local_user=YES
-   user_sub_token=$USER
-   local_root=/home/$USER
-   ```
-
-2. Start FTP server with:
-   ```
-   sudo service vsftpd restart
-   ```
-
-3. In Visual Studio Code, install the `Remote FS` extension and add the following configuration. Make sure that you use the IP address of your RPi and change `"username"` and `"rootPath"` if your installation is different from what is described above.
-   ```
-   "remotefs.remote": {
-      "dev": {
-      "scheme": "sftp",
-      "host": "172.20.10.2",
-      "username": "qdspy",
-      "rootPath": "/home/qdspy/QDSpy"
-      }
-   }
-   ```
-
-### GitHub
-
-If the repository was cloned using HTTPS, it is recommended to use GitHub CLI for managing credentials. To install `gh`, go [here](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Then authenticate to Git using `gh auth login` and follow the instructions.
-
-To contribute changes:
-```
-git config --global user.name "user_name"
-git config --global user.email "email_address"
-git add .
-git commit -m "what has changed"
-git push origin experimental
-``` 
 
 ### DPI timing with the DLP230NP EVM
 
