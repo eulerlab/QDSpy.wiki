@@ -17,24 +17,24 @@ The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("boo
 
 1. Making the connection
 
-TI provides a ribbon cable to connect RPi and DLP (see [manual](https://www.ti.com/lit/pdf/dlpu103)). However, as we use two pins from the pin header for a different purpose, a connection board that keeps RPi pins `GP26` and `GP27` disconnected from the DLP is needed. In the configuration described in the DLP manual, these pins are configured floating and only used for flash/FPGA mode. This means, when running the DLP as a display, we do not need these pins. 
+  TI provides a ribbon cable to connect RPi and DLP (see [manual](https://www.ti.com/lit/pdf/dlpu103)). However, as we use two pins from the pin header for a different purpose, a connection board that keeps RPi pins `GP26` and `GP27` disconnected from the DLP is needed. In the configuration described in the DLP manual, these pins are configured floating and only used for flash/FPGA mode. This means, when running the DLP as a display, we do not need these pins. 
 
-Instead, on the RPi side, these pins are configured as:
-- `GPIO26` input - QDSpy can wait for trigger signals on this pin (e.g., to start a stimulus sequence)
-- `GPIO27` output - QDSpy uses this pin to signal when a stimulus trial as started ("marker" in QDSpy stimulus scripts) 
+  Instead, on the RPi side, these pins are configured as:
+  - `GPIO26` input - QDSpy can wait for trigger signals on this pin (e.g., to start a stimulus sequence)
+  - `GPIO27` output - QDSpy uses this pin to signal when a stimulus trial as started ("marker" in QDSpy stimulus scripts) 
 
-A simple [connector board](https://github.com/eulerlab/QDSpy/tree/experimental/Devices/dldcr230/pcb) (Fig. 3.1) breaks these two pins out. It also allows for an LED to check QDSpy marker signals.
+  A simple [connector board](https://github.com/eulerlab/QDSpy/tree/experimental/Devices/dldcr230/pcb) (Fig. 3.1) breaks these two pins out. It also allows for an LED to check QDSpy marker signals.
 
-Fig. 3.1 - Simple connector board; PCB and circuit  | 
+  Fig. 3.1 - Simple connector board; PCB and circuit  | 
 :--|
 [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png) | 
 
 <br>
-https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
 
-The connector board links RPi and DLP, replacing the ribbon cable (Fig. 3.2).
 
-Fig. 3.2 - Connector board mounted on RPi and DLP  | 
+  The connector board links RPi and DLP, replacing the ribbon cable (Fig. 3.2).
+
+  Fig. 3.2 - Connector board mounted on RPi and DLP  | 
 :--|
 [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg) | 
 
