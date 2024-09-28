@@ -19,9 +19,7 @@ TI provides a ribbon cable to connect RPi and DLP (see [manual](https://www.ti.c
 
 Fig. 3.1 - Connecting board   | 
 :--|
-[<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
-" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
-) | 
+[<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png) | 
 
 <br>
 https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
