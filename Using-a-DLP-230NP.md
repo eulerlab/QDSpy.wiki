@@ -4,6 +4,8 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 
 > [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png) DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
+> NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
+
 - [Connecting the RPi4 with a DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#Connecting-the-RPi-4B-with-a-DLP-230NP)
 - ...
 
@@ -11,13 +13,20 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 
 The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("bookworm") has been successfully installed using the instructions provided [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)).
 
-> NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
-
 > NOTE: _Other than described in the manual, the LCr requires more that 5 V; in our hands 5.5 V were needed to run it reliable (that is, keeping it from rebooting). An adjustable lab power supply can be used for testing. Eventually, however, one should use the power supply recommended by TI in the [DLP 230NP's user manual](https://www.ti.com/lit/pdf/dlpu103)._
 
-...
+TI provides a ribbon cable to connect RPi and DLP (see [manual](https://www.ti.com/lit/pdf/dlpu103)). However, as we use two pins from the pin header for a different purpose, a connection board that keeps RPi pins `GP26` and `GP27` disconnected from the DLP is needed. In the configuration described in the DLP manual, these pins are configured floating and only used for flash/FPGA mode. This means, when running the DLP as a display, we do not need these pins. Instead, on the RPi side, they are configured as 
 
-Fig. 1 - Connecting board   | 
+Fig. 3.1 - Connecting board   | 
+:--|
+[<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
+" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
+) | 
+
+<br>
+https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connector_circuit.png
+
+Fig. 3.2 - Connecting board mounted on RPi and DLP  | 
 :--|
 [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg" align="center" alt="Drawing" width="880"/>](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/connecting_board.jpg) | 
 
