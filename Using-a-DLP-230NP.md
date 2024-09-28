@@ -4,7 +4,8 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 
 > NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
 
-> DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
+
+> [<img src="https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/pics/warnung.png) DISCLAIMER: _These instructions are provided as-is. Improper use of the software may damage LCr and/or the Raspberry Pi and the user takes full responsibility for any damages._
 
 - [Connecting the RPi4 with a DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#Connecting-the-RPi-4B-with-a-DLP-230NP)
 - ...
@@ -16,6 +17,14 @@ The following procedure requires a RPi 4B and assumes that 64-bit Raspbian ("boo
 > NOTE: _Other than described in the manual, the LCr requires more that 5 V; in our hands 5.5 V were needed to run it reliable (that is, keeping it from rebooting). An adjustable lab power supply can be used for testing. Eventually, however, one should use the power supply recommended by TI in the [DLP 230NP's user manual](https://www.ti.com/lit/pdf/dlpu103)._
 
 ...
+
+Abb. 2.2 - Zusammenbau   | 
+:--|
+[<img src="https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png" align="center" alt="Drawing" width="880"/>](https://github.com/teuler/hexbotling/blob/main/pictures/leg_3_wLabels.png) | 
+
+> [<img src="https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png" align="left" alt="Drawing" width="32" />](https://github.com/teuler/hexbotling/blob/main/pictures/warnung.png) Hinweis: Der _Coxa_-Servo ist nun in den Rahmen des Roboters integriert; d.h. man benötigt den Servohalter nur einmal (für _Tibia_). Die Montage ist ansonsten sehr ähnlich.
+
+<br>
 
 
 1. Use the provided ribbon cable to set up the connection between the LCr and the RPi 4 as described in the LCr's manual ([dlpu103a.pdf](https://www.ti.com/lit/pdf/dlpu103)).
