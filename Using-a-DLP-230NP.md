@@ -56,25 +56,23 @@ Currently, the DLP connection, however, needs to be initiated via a Python scrip
 
 ### 3. Initialize the DLP as display 
 
+The RPi uses an I2C link to configure the DLP. Normally, the scripts check the available I2C busses and select the correct one. If that fails, try changing the default bus in `Libraries/i2c.py`. Check with `ls /dev` for available bus number (e.g., indicated by a folder `/dev/i2c-22`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
 
-Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-11`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
+1. Start a remote terminal session (e.g., using TeraTerm).
 
-4. Configure LCr for parallel mode, basically making it a display that the Raspberry Pi can use.
+2. Configure DLP for parallel mode, basically making it a display that the Raspberry Pi can use:
     ```
     source qdspy/bin/activate
     cd ~/QDSpy
     export DISPLAY=:0
-    python Devices/dldcr230/init_parallel_mode.py
+    python init_parallel.py
     ```
-    Now the Desktop should be visible.
-    (__This is where it currently fails with the RPi 5 ...__)
+   Now the Desktop should be visible.
 
-4. Run a stimulus
+3. Run a stimulus
     ```
     python Stimuli/noise_colored1.py
     ``` 
-
-
 
 ## DPI timing for the DLP230NP EVM
 
