@@ -47,13 +47,12 @@ How to modify the `config.txt` is decribed in the [DLP's manual](https://www.ti.
 The configuration file contains a "switch"; if `[none]` is uncommented, the RPi ignores the DLP settings and connects to a normal HDMI display. If `[none]` is commented, the RPi ignores connected HDMI displays and is ready to connect to the DLP. 
 ```
 ...
-# ***
 # Comment the following [none] to activate the DLP
 # ***
 #[none]
 ...
 ```
-Currently, this connection, however, needs to be initiated via a Python script (see below) and therefore requires a remote terminal connection to the RPi.
+Currently, the DLP connection, however, needs to be initiated via a Python script (see next step) and therefore requires a remote terminal connection to the RPi.
 
 
 ### 3. Initialize the DLP as display 
