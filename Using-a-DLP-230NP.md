@@ -7,7 +7,6 @@ To this end, RPi and DLP need to be connected via their pin headers and the conf
 > NOTE: _Note that there are several pitfalls, therefore it is recommended to first set up the devices exactly as described here before playing with the settings._
 
 - [Connecting the RPi4 with a DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#Connecting-the-RPi-4B-with-a-DLP-230NP)
-- ...
 - [DPI timing for the DLP230NP EVM](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#DPI-timing-for-the-DLP230NP-EVM)
 
 ## Connecting the RPi 4B with a DLP 230NP
