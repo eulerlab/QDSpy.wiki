@@ -71,7 +71,9 @@ Fig. 3.2 - Connector board mounted on RPi and DLP  |
 
 ### DPI timing for the DLP230NP EVM
 
-#### Raspberry Pi configuration (`/boot/firmware/config.txt`) for bookworm and 192x1080 pixels at 58 Hz
+Raspberry Pi configuration (`/boot/firmware/config.txt`) for bookworm. For more configurations, see [here](https://github.com/eulerlab/QDSpy/tree/experimental/Devices/dlplcr203_config).
+
+#### RPi 4B, 1920 x 1080 pixels at 58 Hz
 
 ```
 # For more options and information see
@@ -172,22 +174,9 @@ dpi_output_format=458773
 # Works at GPIO DRIVE 5-7
 hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
 # <-
-''' 
+```
 
-
-
-
-********
-
-
-from to_parallel script:
-PixelsClockSamplingEdge = FallingEdge
-IvalidPolarity = ActiveHigh
-HsyncPolarity = ActiveLow
-VsyncPolarity = ActiveLow
-
-
-#### Raspberry Pi configuration (`/boot/config.txt`) for bookworm
+#### RPi 5
 
 Currently not working. The DLP is not recognized / fully configured as a display. Possible reasons:
 - TI recommends increasing the driving current of the pins; not easily done in bookwork (at least, from what I saw)
