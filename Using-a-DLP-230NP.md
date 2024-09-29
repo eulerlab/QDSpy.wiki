@@ -40,12 +40,26 @@ Fig. 3.2 - Connector board mounted on RPi and DLP  |
 
 <br>
 
+### 2. Modify `/boot/firmware/config.txt` of the RPi
+
+How to modify the `config.txt` is decribed in the [DLP's manual](https://www.ti.com/lit/pdf/dlpu103), which, however, refers to an older Rasbian version (bullseye). For configuration files for bookworm, see [below](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP#dpi-timing-for-the-dlp230np-evm).
+
+The configuration file contains a "switch"; if `[none]` is uncommented, the RPi ignores the DLP settings and connects to a normal HDMI display. If `[none]` is commented, the RPi ignores connected HDMI displays and is ready to connect to the DLP. 
+```
 ...
+# ***
+# Comment the following [none] to activate the DLP
+# ***
+#[none]
+...
+```
+Currently, this connection, however, needs to be initiated via a Python script (see below) and therefore requires a remote terminal connection to the RPi.
 
 
-2. Modify `boot/config.txt` (or `boot/firmware/config.txt` for later OS versions) according to the LCr manual; a tested configuration file is also available [here](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/config.txt). 
+### 3. Initialize the DLP as display 
 
-3. Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-11`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
+
+Make sure that the correct I2C port is selected in [`i2c.py`](https://github.com/eulerlab/QDSpy/blob/experimental/Devices/dldcr230/i2c.py]. Check in `/dev/` for port number (e.g. indicated by a folder `dev/i2c-11`) and change `i2c.py` accordingly. You may need to try the available I2C ports to find the one the projector is connected to.
 
 4. Configure LCr for parallel mode, basically making it a display that the Raspberry Pi can use.
     ```
