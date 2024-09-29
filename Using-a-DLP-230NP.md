@@ -62,18 +62,13 @@ Fig. 3.2 - Connector board mounted on RPi and DLP  |
     python Stimuli/noise_colored1.py
     ``` 
 
-### Trouble-shooting
-
-- If the projector continues to reboot, make sure that the power supply provides at least 4 A (as given in the manual). Also, it may help to increase the supply voltage to 5.5 V (do at your own risk!).
 
 
-
-
-### DPI timing for the DLP230NP EVM
+## DPI timing for the DLP230NP EVM
 
 Raspberry Pi configuration (`/boot/firmware/config.txt`) for bookworm. For more configurations, see [here](https://github.com/eulerlab/QDSpy/tree/experimental/Devices/dlplcr203_config).
 
-#### RPi 4B, 1920 x 1080 pixels at 58 Hz
+### RPi 4B, 1920 x 1080 pixels at 58 Hz
 
 ```
 # For more options and information see
@@ -176,7 +171,7 @@ hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
 # <-
 ```
 
-#### RPi 5
+### RPi 5
 
 Currently not working. The DLP is not recognized / fully configured as a display. Possible reasons:
 - TI recommends increasing the driving current of the pins; not easily done in bookwork (at least, from what I saw)
