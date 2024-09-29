@@ -180,7 +180,7 @@ hdmi_timings=1920 0 20 10 10 1080 0 10 10 10 0 0 0 58 0 125000000 3
 
 Currently not working. The DLP is not recognized / fully configured as a display. Possible reasons:
 - TI recommends increasing the driving current of the pins; not easily done in bookwork (at least, from what I saw)
-- Two option(`output enable disable`, `output enable mode` used to configure the DLP are not supported by the KVM driver (for details, see [here](https://pip.raspberrypi.com/categories/685-whitepapers-app-notes/documents/RP-003471-WP/Using-a-DPI-display.pdf).
+- Two option(`output enable disable`, `output enable mode` used to configure the DLP are not supported by the KVM driver (for details, see [here](https://pip.raspberrypi.com/categories/685-whitepapers-app-notes/documents/RP-003471-WP/Using-a-DPI-display.pdf)).
 
 Translation of bullseye parameters to bookworm so far:
 ```
