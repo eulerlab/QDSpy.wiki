@@ -71,7 +71,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     The `export DISPLAY=:0` is only needed if you are in a remote SSH shell and if the command is not already included in the `.bashrc` file (see above).  
     Start a test stimulus:
     ``` 
-    python Stimuli/noise_colored1.py
+    python Stimuli/noise_Colored1.py
     ```
 
 6. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
