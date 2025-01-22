@@ -1,4 +1,5 @@
 ## Feature requests
+- Command line options to convert stimuli into some defined format (e.g., movie, hd5 or numpy data file) with a given frame rate
 - Being able to save the background color explicitly in the `.pickle` file.
 
 ## Open issues
@@ -9,7 +10,7 @@
 
 ## 0.93beta (January 2025)  
 - Experimental and master branches merged
-- 
+- Path issues under Linux (hopefully) solved by collecting all file path related routines in one place (`QDSpy_file_support.py`) and by switching to `pathlib` for path handling.
 
 ## 0.92beta (August 2024) - experimental branch
 - Version that can be controlled via MQTT (work in progress)
