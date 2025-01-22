@@ -3,8 +3,9 @@
 
 ## Open issues
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used.- Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
-- Gamma LUT functionality does not work reliably. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
+- **Gamma LUT functionality does not work reliably**. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 - _Linux version:_ When running QDSpy via SSH, `q` does not abort stimulus presentation.
+- Stimulus containing a **__wait__ raises an uncaught error** if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
 ## 0.93beta (January 2025)  
 - Experimental and master branches merged
