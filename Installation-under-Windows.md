@@ -30,7 +30,7 @@ __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (curr
    ```
    conda install pip
    pip install pyglet==1.5.29
-   pip install moviepy
+   pip install moviepy<2
    pip install PyQt6
    conda install numpy
    conda install pywin32
