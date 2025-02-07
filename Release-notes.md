@@ -9,6 +9,15 @@
 - Stimulus containing a **__wait__ raises an uncaught error** if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
 ## 0.93beta (January 2025)  
+- Some bug fixes:
+  - Allow using file paths that contain spaces
+  - Log file path fixed
+  - `QDSpy_checks.py` disabled - caused errors (?)
+  - `QDSpy_core_shader.py`: fix joining paths
+  - `Freeze `moviepy` package to version <2 because of breaking changes
+  - In `QDSpy_core.py`, use `sys.executable` instead of `"python"`, because this ensures that Python is call within the current virtual environment (Windows)
+
+## 0.93beta (January 2025)  
 - Experimental and master branches merged
 
 #### Changes:
