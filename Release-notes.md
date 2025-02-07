@@ -8,7 +8,7 @@
 - _Linux version:_ When running QDSpy via SSH, `q` does not abort stimulus presentation.
 - Stimulus containing a **__wait__ raises an uncaught error** if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
-## 0.93beta (January 2025)  
+## 0.94beta (February 2025)  
 - Some bug fixes:
   - Allow using file paths that contain spaces
   - Log file path joining fixed in `QDSpy_GUI_main.py`
