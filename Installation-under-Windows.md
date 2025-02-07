@@ -8,6 +8,47 @@ __Note:__ _I tested different virtual environments for Python to keep the QDSpy 
 
 __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
 
+### Using standard Python 
+1. Install Python from [python.org](https://www.python.org/)
+
+2. Make sure that `pip` and `virtualenv` are up to date
+   ```
+   python.exe -m pip install --upgrade pip
+   pip install virtualenv
+   ```
+
+3. Clone the branch of choice to a new location on your drive:  
+   ```
+   git clone https://github.com/eulerlab/QDSpy.git
+   ```
+   or 
+   ```
+   git clone -b experimental https://github.com/eulerlab/QDSpy.git
+   ```
+
+4. Change into that folder, create a new virtual environment, and activate it. The powershell command is only needed, if activating the environment fails due to safety restrictions.
+   ```
+   cd QDSpy
+   python -m venv qdspy
+   powershell -ExecutionPolicy Bypass
+   .\qdspy\Scripts\activate
+   ```
+
+5. Install packages.
+   ```
+   pip install -r requirements.txt
+   ```
+
+6. Make sure that Windows knows the variable `PYTHONPATH` set to your QDSpy folder.   
+To check, use:
+   ```
+   $env:PYTHONPATH
+   ```
+   To set the folder (e.g., for `c:\qdspy`), use:
+   ```
+   [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
+
+### Using the Anaconda distribution
 1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
 
 2. Clone the branch of choice to a new location on your drive:  
@@ -38,10 +79,6 @@ __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (curr
    conda install pyserial 
    conda install hidapi
    conda instal pygame
-   ```
-   If you don't care about the `conda` environment, you can also use the much quicker: 
-   ``` 
-   pip install -r requirements.txt
    ```
 
 5. Make sure that Windows knows the variable `PYTHONPATH` set to your QDSpy folder.   
