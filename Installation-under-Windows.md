@@ -47,6 +47,7 @@ To check, use:
    To set the folder (e.g., for `c:\qdspy`), use:
    ```
    [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
+   ```
 
 ### Using the Anaconda distribution
 1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
