@@ -11,7 +11,7 @@
 ## 0.93beta (January 2025)  
 - Some bug fixes:
   - Allow using file paths that contain spaces
-  - Log file path fixed
+  - Log file path joining fixed in `QDSpy_GUI_main.py`
   - `QDSpy_checks.py` disabled - caused errors (?)
   - `QDSpy_core_shader.py`: fix joining paths
   - `Freeze `moviepy` package to version <2 because of breaking changes
