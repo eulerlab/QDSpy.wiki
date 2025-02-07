@@ -16,6 +16,7 @@
   - `QDSpy_core_shader.py`: fix joining paths
   - `Freeze `moviepy` package to version <2 because of breaking changes
   - In `QDSpy_core.py`, use `sys.executable` instead of `"python"`, because this ensures that Python is call within the current virtual environment (Windows)
+  - `hid` package for Python 3.13 added
 
 ## 0.93beta (January 2025)  
 - Experimental and master branches merged
