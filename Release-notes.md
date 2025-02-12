@@ -15,7 +15,10 @@
   - `QDSpy_checks.py` disabled - caused errors (?)
   - `QDSpy_core_shader.py`: fix joining paths
   - `Freeze `moviepy` package to version <2 because of breaking changes
-  - In `QDSpy_core.py`, use `sys.executable` instead of `"python"`, because this ensures that Python is call within the current virtual environment (Windows)
+  - In `QDSpy_core.py`, use `sys.executable` instead of `"python"`, because this ensures that Python is call within the current virtual environment 
+  - More path joining bugs fixed
+  - Now writes log file continuously, such that it is not lost when QDSpy crashes. If necessary, the previous behaviour can be restored by setting `QDSpy_saveLogInTheEnd` in `QDSpy_global.py` to `True`.
+(Windows)
   - `hid` package for Python 3.13 added
 
 ## 0.93beta (January 2025)  
