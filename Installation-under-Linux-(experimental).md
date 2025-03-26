@@ -37,7 +37,8 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     sudo apt install libhidapi-libusb0
     pip install hidapi hid
     pip install pyglet==1.5.29
-    pip install moviepy psutil pyserial
+    pip install "moviepy<2.0" 
+    pip install psutil pyserial
     pip install pyopengl
     pip install pygame
     pip install lgpio
