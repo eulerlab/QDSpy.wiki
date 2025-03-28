@@ -30,6 +30,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
 3. Install required packages:
     
     ``` 
+    sudo apt install python3-pyqt6
     sudo apt-get install libatlas-base-dev
     pip install --upgrade numpy
     sudo apt-get install mesa-utils
