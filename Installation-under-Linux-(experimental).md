@@ -1,6 +1,6 @@
 - [Installation on a Raspberry Pi 4B or 5](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#Installation-on-a-Raspberry-Pi-4B-or-5)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
-- [Notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes)
+- [Notes for developers](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-for-developers)
 
 ## Installation on a Raspberry Pi 4B or 5
 
