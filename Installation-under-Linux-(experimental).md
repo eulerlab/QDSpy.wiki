@@ -1,15 +1,15 @@
-- [Installation on a Raspberry Pi 4B](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#Installation-on-a-Raspberry-Pi-4B)
+- [Installation on a Raspberry Pi 4B or 5](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#Installation-on-a-Raspberry-Pi-4B-or-5)
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Notes](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes)
 
-## Installation on a Raspberry Pi 4B
+## Installation on a Raspberry Pi 4B or 5
 
-The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Raspbian (bookworm). It is currently being adapted to a Raspberry Pi 5, therefore, these instructions may change in the future. For the installation, we assume that:
+The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) running 64-bit Raspbian (bookworm). Note that the last adjustments of these instructions were based on an installation on a Raspberry Pi 5. For the installation, we assume that:
 
 - the hostname is `rpi5qdspy`, 
 - with a user `qdspy` and the password being `Rabbit`. 
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
-- The system is up to date (`sudo apt-get update`, `sudo apt-get upgrade`).
+- The system is up to date (`sudo apt update`, `sudo apt upgrade`).
 
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
@@ -63,7 +63,26 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     ```
     ... and reboot.
 
-5. Test the installation
+5. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
+   To direct the stimulus window as fullscreen to display #0, change in section `[Stage]`:
+   ```
+   int_screen_width_pix = 0
+   int_screen_index = 0
+   ```
+   To enable the use of movies (which are treated as textures), change in section `[Tweaking]`:
+   ```
+   bool_use3dtextures = 1
+   ```
+   Sound is not yet supported, hence change in section `[Sound]`:
+   ```
+   bool_use_sound = False
+   ``` 
+   To use digital I/O change in section `[Timing]`:
+   ```
+   str_digitalio_board_type = RaspberryPi
+   ```
+
+6. Test the installation
 
     After the reboot, re-activate the Python environment and change into the `QDSpy` folder: 
     ```
@@ -76,28 +95,6 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     ``` 
     python Stimuli/noise_Colored1.py
     ```
-
-6. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
-   To direct the stimulus window as fullscreen to display #0, change in section `[Stage]`:
-   ```
-   int_screen_width_pix = 0
-   int_screen_index = 0
-   ```
-   To enable the use of movies (which are treated as textures), change in section `[Tweaking]`:
-   ```
-   bool_use3dtextures = 1
-   ```
-
-7. To display a grating on the desktop and remove the trash bin symbol, open the desktop configuration file:
-   ```
-   sudo nano /etc/xdg/pcmanfm/LXDE-pi/desktop-items-0.conf
-   ```
-   ... and change the following lines:
-   ```
-   wallpaper_mode=stretch
-   wallpaper=/home/qdspy/QDSpy/grating.jpg
-   show_trash=0
-   ```
 
 ## Current issues
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
