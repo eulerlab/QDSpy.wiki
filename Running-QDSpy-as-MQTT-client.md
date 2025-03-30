@@ -20,7 +20,7 @@ The client replies to every command in a similar format: The topic is `qds/<UUID
 The following was tested with the QDSpy client running on a Raspberry Pi 5. It is assumed that QDSpy was installed following [these instructions](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)).
 
 1. In the configuration file (`QDSpy.ini`), the MQTT broker and a unique ID are defined:
-   ```
+   ```ini
    [MQTT]
    str_mqtt_broker_address = test.mosquitto.org
    str_mqtt_uuid = d6d09beb68a3448a
