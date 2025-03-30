@@ -4,12 +4,12 @@
 
 The following was tested with the QDSpy client running on a Raspberry Pi 5. It is assumed that QDSpy was installed following [these instructions](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)).
 
-The QDSpy client (`QDSpy_MQTT_main.py`) receives commands via the MQTT broker. These commands are published by the server as messages under the topic `qds/<UUID>/srv`, with the format `<command>,<message index>,<value1>[,<value2], ...]`. 
+The __QDSpy client__ (`QDSpy_MQTT_main.py`) receives commands via the MQTT broker. These commands are published by the server as messages under the topic `qds/<UUID>/srv`, with the format `<command>,<message index>,<value1>[,<value2], ...]`. 
 - `UUID` is the unique ID of the client-server connection (see below)
 - `command` tells the client to load a stimulus, run it, etc.
 - `message index` is steadily increasing, allowing to match commands with replies (not yet used).
 - `value1`, ... are parameters (e.g., a stimulus file name).
-Any programs that can publish and subscribe MQTT messages can serve as QDSpy server. For the examples below, we will use a small test program (`test_mqtt.py`).
+Any programs that can publish and subscribe MQTT messages can serve as __QDSpy server__. For the examples below, we will use a small test program (`test_mqtt.py`).
 
 The client replies to every command in a similar format: The topic is `qds/<UUID>/cli`, the message `<reply>,<message index>,<value1>[,<value2], ...]`. 
 - `reply` can be `ok`, `error` (followed by an error code and an error message), or `state` (followed by a state ID and the state name).
