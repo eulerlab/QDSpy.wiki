@@ -69,4 +69,19 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    20250330_185053    INFO   MQTT|-> `qds/d6d09beb68a3448a/srv state,0`
    20250330_185053    INFO   MQTT|<- `qds/d6d09beb68a3448a/cli state,0,2,ready`
    ```
+5. Compile, load, and run a stimulus.
+   ```bash
+   python test_mqtt.py compile,Test6_rp5
+   ```
+   ... compiles the stimulus file, if it exists. For stimuli that take longer to compile, check state before issuing the next command.
+   ```bash
+   python test_mqtt.py load,Test6_rp5
+   ```
+   ... loads the compiled stimulus, ready to play with:
+   ```bash
+   python test_mqtt.py play
+   ```
+   Use `stop` to end the stimulus presentation, and `exit` to terminate the client.
+
+
 
