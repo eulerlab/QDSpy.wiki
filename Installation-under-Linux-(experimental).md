@@ -102,7 +102,7 @@ For a detailed list of open and solved issues, see [release notes](https://githu
 - `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
 - No GUI under Linux
 
-## Notes
+## Notes for developers
 
 ### Use remote SFTP to work on the RPi from Visual Studio Code
 
