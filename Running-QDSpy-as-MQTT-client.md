@@ -5,7 +5,7 @@
 
 The __QDSpy client__ (`QDSpy_MQTT_main.py`) receives commands via the MQTT broker. These commands are published by the server as messages under the topic 
 
-    `qds/<UUID>/srv`. 
+    qds/<UUID>/srv
 
 The messages have the format:    
 
