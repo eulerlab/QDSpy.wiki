@@ -45,6 +45,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) running 64-bit Ra
     pip install lgpio
     pip install gpiozero
     pip install colorama
+    pip install paho-mqtt
     ```
 
 4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
