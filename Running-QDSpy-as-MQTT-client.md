@@ -45,13 +45,13 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    Now the client is ready.
 
 3. Prepare the environment for the test program (the MQTT server) in a second shell on the same Raspberry Pi or on a different machine (e.g., a PC). Note that you need to change the commands depending on the OS you are using.
-   ```
+   ```bash
    cd ~
    source qdspy/bin/activate
    cd QDSpy
    ```
 4. Check the state of the QDSpy client:
-   ```
+   ```bash
    python test_mqtt.py state
    ```
    ... will result in something like:
