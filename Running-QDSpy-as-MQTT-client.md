@@ -25,10 +25,11 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    str_mqtt_broker_address = test.mosquitto.org
    str_mqtt_uuid = d6d09beb68a3448a
    ```
-   Both parameters must be the same on 
+   Both parameters must be the same for client and server.
 
 2. Start the client on the Raspberry Pi. Open a terminal and run:
    ```
+   cd ~
    source qdspy/bin/activate
    cd QDSpy
    python QDSpy_MQTT_main.py 
@@ -41,5 +42,30 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    20250330_175920   DEBUG   MQTT|Start listening ...
    20250330_175920      ok   MQTT|Connected to `test.mosquitto.org`
    ```
+   Now the client is ready.
 
+3. Prepare the environment for the test program (the MQTT server) in a second shell on the same Raspberry Pi or on a different machine (e.g., a PC). Note that you need to change the commands depending on the OS you are using.
+   ```
+   cd ~
+   source qdspy/bin/activate
+   cd QDSpy
+   ```
+4. Check the state of the QDSpy client:
+   ```
+   python test_mqtt.py state
+   ```
+   ... will result in something like:
+   20250330_185053   DEBUG   MQTT|Connecting to `test.mosquitto.org` ...
+   20250330_185053   DEBUG   MQTT|Start listening ...
+   20250330_185053      ok   MQTT|Connected to `test.mosquitto.org`
+   20250330_185053    INFO   MQTT|<- `qds/d6d09beb68a3448a/srv state,0`
+   20250330_185053    INFO   MQTT|-> `qds/d6d09beb68a3448a/cli state,0,2,ready`
+   20250330_185054   DEBUG   MQTT|Stop listening
+   ```
+   ... indicating that the client is ready. 
+   In the terminal of the client, is should look like this:
+   ```
+   20250330_185053    INFO   MQTT|-> `qds/d6d09beb68a3448a/srv state,0`
+   20250330_185053    INFO   MQTT|<- `qds/d6d09beb68a3448a/cli state,0,2,ready`
+   ```
 
