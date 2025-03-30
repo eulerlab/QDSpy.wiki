@@ -64,26 +64,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
     ```
     ... and reboot.
 
-5. Change some settings from the default in the `QDSpy.ini` file, which has been created by running the first stimulus. 
-   To direct the stimulus window as fullscreen to display #0, change in section `[Stage]`:
-   ```
-   int_screen_width_pix = 0
-   int_screen_index = 0
-   ```
-   To enable the use of movies (which are treated as textures), change in section `[Tweaking]`:
-   ```
-   bool_use3dtextures = 1
-   ```
-   Sound is not yet supported, hence change in section `[Sound]`:
-   ```
-   bool_use_sound = False
-   ``` 
-   To use digital I/O change in section `[Timing]`:
-   ```
-   str_digitalio_board_type = RaspberryPi
-   ```
-
-6. Test the installation
+5. Test the installation
 
     After the reboot, re-activate the Python environment and change into the `QDSpy` folder: 
     ```
@@ -96,6 +77,30 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
     ``` 
     python Stimuli/noise_Colored1.py
     ```
+    If you get error messages, some parameters may not have been correctly set yet (see next point).
+
+6. Change some settings from the default in the respective sections of the configuration file (`QDSpy.ini`). A fresh configuration file is always generated when starting QDSpy, if no `QDSpy.ini` is found:
+   To direct the stimulus window as fullscreen to display #0:
+   ```
+   [Stage]
+   int_screen_width_pix = 0
+   int_screen_index = 0
+   ```
+   To enable the use of movies, which are internally treated as textures:
+   ```
+   [Tweaking]
+   bool_use3dtextures = 1
+   ```
+   To disable sound, which is not yet supported:
+   ```
+   [Sound]
+   bool_use_sound = False
+   ``` 
+   To use digital I/O:
+   ```
+   [Timing]
+   str_digitalio_board_type = RaspberryPi
+   ```
 
 ## Current issues
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
