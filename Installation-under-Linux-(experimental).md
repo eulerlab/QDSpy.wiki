@@ -16,21 +16,21 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 
 1. Start by creating a new Python environment in the `home` directory and activate the environment:
 
-    ```
+    ```bash
     cd ~
     python -m venv qdspy
     source qdspy/bin/activate
     ```
 2. Make sure that `pip` is up to date and clone the experimental branch of QDSpy:
 
-    ```
+    ```bash
     pip install --upgrade pip
     git clone -b experimental https://github.com/eulerlab/QDSpy.git
     ```
 
 3. Install required packages:
     
-    ``` 
+    ```bash
     sudo apt install python3-pyqt6
     sudo apt-get install libatlas-base-dev
     pip install --upgrade numpy
@@ -51,11 +51,11 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 
 4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
 
-    ```
+    ```bash
     sudo nano ~/.bashrc
     ```
     Add the following lines at the end:
-    ```
+    ```bashrc
     PATH="${PATH}:/home/qdspy/QDSpy"
     export PATH
     PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
@@ -67,37 +67,37 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 5. Test the installation
 
     After the reboot, re-activate the Python environment and change into the `QDSpy` folder: 
-    ```
+    ```bash
     source qdspy/bin/activate
     cd QDSpy
     export DISPLAY=:0
     ```
     The `export DISPLAY=:0` is only needed if you are in a remote SSH shell and if the command is not already included in the `.bashrc` file (see above).  
     Start a test stimulus:
-    ``` 
+    ```bash
     python Stimuli/noise_Colored1.py
     ```
     If you get error messages, some parameters may not have been correctly set yet (see next point).
 
 6. Change some settings from the default in the respective sections of the configuration file (`QDSpy.ini`). A fresh configuration file is always generated when starting QDSpy, if no `QDSpy.ini` is found:
    To direct the stimulus window as fullscreen to display #0:
-   ```
+   ```ini
    [Stage]
    int_screen_width_pix = 0
    int_screen_index = 0
    ```
    To enable the use of movies, which are internally treated as textures:
-   ```
+   ```ini
    [Tweaking]
    bool_use3dtextures = 1
    ```
    To disable sound, which is not yet supported:
-   ```
+   ```ini
    [Sound]
    bool_use_sound = False
    ``` 
    To use digital I/O:
-   ```
+   ```ini
    [Timing]
    str_digitalio_board_type = RaspberryPi
    ```
@@ -113,12 +113,12 @@ For a detailed list of open and solved issues, see [release notes](https://githu
 ### Use remote SFTP to work on the RPi from Visual Studio Code
 
 1. Ìnstructions on the RPi side were based on [this](https://pimylifeup.com/raspberry-pi-ftp/):
-   ```
+   ```bash
    sudo apt install vsftpd
    sudo nano /etc/vsftpd.conf
    ```
    Change the configuration settings to:
-   ```
+   ```ini
    anonymous_enable=NO
    local_enable=YES
    write_enable=YES
@@ -129,12 +129,12 @@ For a detailed list of open and solved issues, see [release notes](https://githu
    ```
 
 2. Start FTP server with:
-   ```
+   ```bash
    sudo service vsftpd restart
    ```
 
 3. In Visual Studio Code, install the `Remote FS` extension and add the following configuration. Make sure that you use the IP address of your RPi and change `"username"` and `"rootPath"` if your installation is different from what is described above.
-   ```
+   ```json
    "remotefs.remote": {
       "dev": {
       "scheme": "sftp",
@@ -150,7 +150,7 @@ For a detailed list of open and solved issues, see [release notes](https://githu
 If the repository was cloned using HTTPS, it is recommended to use GitHub CLI for managing credentials. To install `gh`, go [here](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Then authenticate to Git using `gh auth login` and follow the instructions.
 
 To contribute changes:
-```
+```bash
 git config --global user.name "user_name"
 git config --global user.email "email_address"
 git add .
