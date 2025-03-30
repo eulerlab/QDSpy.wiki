@@ -28,7 +28,7 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    Both parameters must be the same for client and server.
 
 2. Start the client on the Raspberry Pi. Open a terminal and run:
-   ```
+   ```bash
    cd ~
    source qdspy/bin/activate
    cd QDSpy
