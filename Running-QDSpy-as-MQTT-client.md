@@ -9,6 +9,7 @@ The __QDSpy client__ (`QDSpy_MQTT_main.py`) receives commands via the MQTT broke
 - `command` tells the client to load a stimulus, run it, etc.
 - `message index` is steadily increasing, allowing to match commands with replies (not yet used).
 - `value1`, ... are parameters (e.g., a stimulus file name).
+
 Any programs that can publish and subscribe MQTT messages can serve as __QDSpy server__. For the examples below, we will use a small test program (`test_mqtt.py`).
 
 The client replies to every command in a similar format: The topic is `qds/<UUID>/cli`, the message `<reply>,<message index>,<value1>[,<value2], ...]`. 
