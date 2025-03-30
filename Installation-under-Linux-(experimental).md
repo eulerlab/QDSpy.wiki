@@ -10,6 +10,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 - with a user `qdspy` and the password being `Rabbit`. 
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
 - The system is up to date (`sudo apt update`, `sudo apt upgrade`).
+- Make sure that the graphics card runs at 60 Hz refresh rate.
 
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
@@ -99,7 +100,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 ## Current issues
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
 
-- `SwapIntervalEXT()` not supported? Dropped frames like due to non-vsynched graphics.
+- OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
 - No GUI under Linux
 
 ## Notes for developers
