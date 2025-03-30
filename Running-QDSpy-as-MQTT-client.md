@@ -55,6 +55,7 @@ The following was tested with the QDSpy client running on a Raspberry Pi 5. It i
    python test_mqtt.py state
    ```
    ... will result in something like:
+   ```
    20250330_185053   DEBUG   MQTT|Connecting to `test.mosquitto.org` ...
    20250330_185053   DEBUG   MQTT|Start listening ...
    20250330_185053      ok   MQTT|Connected to `test.mosquitto.org`
