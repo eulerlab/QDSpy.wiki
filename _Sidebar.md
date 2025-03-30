@@ -5,5 +5,6 @@
 2.1. [... under Windows](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Windows)  
 2.2. [... under Linux (experimental)](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental))  
 3. [Using a LightCrafter DLP 230NP](https://github.com/eulerlab/QDSpy/wiki/Using-a-DLP-230NP)  
-4. Notes  
-4.1. [Aspect ratio of shader patterns](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns)  
+4. [Running QDSpy as MQTT client](https://github.com/eulerlab/QDSpy/wiki/Running-QDSpy-as-MQTT-client)
+5. Notes  
+5.1. [Aspect ratio of shader patterns](https://github.com/eulerlab/QDSpy/wiki/Aspect-ratio-of-shader-patterns)  
