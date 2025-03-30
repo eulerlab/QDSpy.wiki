@@ -1,4 +1,4 @@
-- [Testing MQTT](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#Installation-on-a-Raspberry-Pi-4B-or-5)
+- [Testing MQTT](https://github.com/eulerlab/QDSpy/wiki/Running-QDSpy-as-MQTT-client#testing-mqtt)
 
 ## Testing MQTT 
 
