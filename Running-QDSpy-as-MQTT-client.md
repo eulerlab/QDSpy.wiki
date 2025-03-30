@@ -3,9 +3,7 @@
 
 ## How it works
 
-The __QDSpy client__ (`QDSpy_MQTT_main.py`) receives commands via the MQTT broker. These commands are published by the server as messages under the topic `qds/<UUID>/srv`.
-
-The messages have the format `<command>,<message index>,<value1>[,<value2], ...]`, with:
+The __QDSpy client__ (`QDSpy_MQTT_main.py`) receives commands via the MQTT broker. These commands are published by the server as messages under the topic `qds/<UUID>/srv`. The messages have the format `<command>,<message index>,<value1>[,<value2], ...]`, with:
 
 - `UUID` is the unique ID of the client-server connection (see below)
 - `command` tells the client to load a stimulus, run it, etc.
