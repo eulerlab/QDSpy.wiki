@@ -107,6 +107,7 @@ For a detailed list of open and solved issues, see [release notes](https://githu
 
 - OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
 - No GUI under Linux
+- If `import PyQt6` fails, try to install it using `pip install PyQt6 --only-binary :all:` from within the virtual environment.
 
 ## Notes for developers
 
