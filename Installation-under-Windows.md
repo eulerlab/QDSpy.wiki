@@ -49,17 +49,14 @@ To check, use:
    [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
    ```
 7. Create a tailored shortcut to QDSpy. This automatically starts a powershell, changes to the QDSpy folder, and activates the Python virtual environment:
-- Create a shortcut on the Windows desktop, open "properties" via right-clicking on the icon
-- Under "target" enter the following line, starting with the path to `powershell.exe` on your system:
-  ```
-  `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
-  ```
-- Under "Execute in" enter the path to your QDSpy folder, e.g.:
-  ```
-  C:\Users\karle\QDSpy
-  ```
-- Optionally, you can change the shortcut's icon to that of QDSpy (in the QDSpy folder).
-- Save changes.
+   - Create a shortcut on the Windows desktop, open "properties" via right-clicking on the icon
+   - Under "target" enter the following line, starting with the path to `powershell.exe` on your system:
+   ```
+   C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
+   ```
+   - Under "Execute in" enter the path to your QDSpy folder (e.g., `C:\Users\karle\QDSpy`)
+   - Optionally, you can change the shortcut's icon to that of QDSpy (in the QDSpy folder).
+   - Save changes.
 
 ### Using the Anaconda distribution (not recommended)
 1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
