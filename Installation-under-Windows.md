@@ -54,7 +54,7 @@ To check, use:
       ```
       C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
       ```
-     ... or, powershell 7 is installed:
+     ... or, if the newer PowerShell 7 (`pwsh.exe`) is installed:
       ```
       "C:\Program Files\PowerShell\7\pwsh.exe" -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
       ```
