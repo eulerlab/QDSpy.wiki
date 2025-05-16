@@ -54,6 +54,10 @@ To check, use:
       ```
       C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
       ```
+     ... or, powershell 7 is installed:
+      ```
+      "C:\Program Files\PowerShell\7\pwsh.exe" -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
+      ```
    - Under "Execute in" enter the path to your QDSpy folder (e.g., `C:\Users\karle\QDSpy`)
    - Optionally, you can change the shortcut's icon to that of QDSpy (in the QDSpy folder).
    - Save changes.
