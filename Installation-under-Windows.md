@@ -4,11 +4,11 @@ For installation instructions under Linux, see [here](https://github.com/eulerla
 
 ## Installation under Windows 11
 
-__Note:__ _I tested different virtual environments for Python to keep the QDSpy installation isolated from the system but none of these were really convincing. The following procedure works but still requires `pip` for some packages in a `conda` environment._ 
+__Note:__ _I recommend using the procedure with standard Python (w/o Anaconda)._ 
 
 __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
 
-### Using standard Python 
+### Using standard Python (recommended)
 1. Install Python from [python.org](https://www.python.org/)
 
 2. Make sure that `pip` and `virtualenv` are up to date
@@ -48,8 +48,20 @@ To check, use:
    ```
    [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
    ```
+7. Create a tailored shortcut to QDSpy. This automatically starts a powershell, changes to the QDSpy folder, and activates the Python virtual environment:
+- Create a shortcut on the Windows desktop, open "properties" via right-clicking on the icon
+- Under "target" enter the following line, starting with the path to `powershell.exe` on your system:
+  ```
+  `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command "& { .\qdspy\Scripts\activate }"
+  ```
+- Under "Execute in" enter the path to your QDSpy folder, e.g.:
+  ```
+  C:\Users\karle\QDSpy
+  ```
+- Optionally, you can change the shortcut's icon to that of QDSpy (in the QDSpy folder).
+- Save changes.
 
-### Using the Anaconda distribution
+### Using the Anaconda distribution (not recommended)
 1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
 
 2. Clone the branch of choice to a new location on your drive:  
