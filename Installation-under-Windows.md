@@ -6,7 +6,7 @@ __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (curr
 
 ## Installation under Windows 11 (recommended)
 
-This version uses [`uv`][https://github.com/astral-sh/uv], a new and fast Python package and project manager, written in Rust. It assumes that you are using Windows powershell.
+This version uses [`uv`](https://github.com/astral-sh/uv), a new and fast Python package and project manager, written in Rust. It assumes that you are using Windows powershell.
 
 1. Install Python from [python.org](https://www.python.org/)
 
