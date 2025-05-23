@@ -2,13 +2,42 @@ These are the latest instructions for the QDSpy installation under Windows 11.
 For more details, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
 For installation instructions under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
-## Installation under Windows 11
-
-__Note:__ _I recommend using the procedure with standard Python (w/o Anaconda)._ 
-
 __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
 
-### Using standard Python (recommended)
+## Installation under Windows 11 (recommended)
+
+This version uses [`uv`][https://github.com/astral-sh/uv], a new and fast Python package and project manager, written in Rust. It assumes that you are using Windows powershell.
+
+1. Install Python from [python.org](https://www.python.org/)
+
+2. Install `uv`:
+   ```
+   pip install uv
+   ```
+   If running `uv` results in an error, try replacing `user` with the username of the account under which you are logged in.
+   ```
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   $env:Path = "C:\Users\user\.local\bin;$env:Path"
+   ```
+
+3. Clone the branch of choice to a new location on your drive:  
+   ```
+   git clone https://github.com/eulerlab/QDSpy.git
+   ```
+   or 
+   ```
+   git clone -b experimental https://github.com/eulerlab/QDSpy.git
+   ```
+4. Start QDSpy:
+   ```
+   cd QDSpy
+   uv run QDSpy_GUI_main.py
+   ```
+   Note that when using the command for the first time, `uv` will automatically create a virtual environment and install the required packages.
+
+
+## Installation under Windows 11 (deprecated)
+
 1. Install Python from [python.org](https://www.python.org/)
 
 2. Make sure that `pip` and `virtualenv` are up to date
@@ -62,49 +91,3 @@ To check, use:
    - Optionally, you can change the shortcut's icon to that of QDSpy (in the QDSpy folder).
    - Save changes.
 
-### Using the Anaconda distribution (not recommended)
-1. Install [Anaconda](https://www.anaconda.com/download) (currently with Python v3.11)
-
-2. Clone the branch of choice to a new location on your drive:  
-   ```
-   git clone https://github.com/eulerlab/QDSpy.git
-   ```
-   or    
-   ```
-   git clone -b experimental https://github.com/eulerlab/QDSpy.git
-   ```
-3. Change into that folder, create a new conda environment, and activate it:
-   ```
-   cd qdspy
-   conda config --add channels conda-forge
-   conda create --name qdspy
-   conda activate qdspy
-   ```
-
-4. Install packages.
-   ```
-   conda install pip
-   pip install pyglet==1.5.29
-   pip install moviepy<2
-   pip install PyQt6
-   conda install numpy
-   conda install pywin32
-   conda install psutil 
-   conda install pyserial 
-   conda install hidapi
-   conda instal pygame
-   ```
-
-5. Make sure that Windows knows the variable `PYTHONPATH` set to your QDSpy folder.   
-To check, use:
-   ```
-   $env:PYTHONPATH
-   ```
-   To set the folder (e.g., for `c:\qdspy`), use:
-   ```
-   [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
-   ```
-
-### Troubleshooting
-
-- In case installing a package with `conda` does not work, try `pip` instead (see note above).
