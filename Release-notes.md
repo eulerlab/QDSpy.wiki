@@ -8,7 +8,10 @@
 - _Linux version:_ When running QDSpy via SSH, `q` does not abort stimulus presentation.
 - Stimulus containing a **__wait__ raises an uncaught error** if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
-## 0.95beta (started)  
+
+## 0.9.6 (started)  
+
+## 0.95beta
 - Aims: MQTT version, increased Linux compatibility (Raspberry Pi) ...
 
 ## 0.94beta (February 2025)  
