@@ -11,7 +11,7 @@
 
 ## 0.9.6 (started)  
 
-## 0.95beta
+## 0.95beta (May 2025)
 - Aims: MQTT version, increased Linux compatibility (Raspberry Pi) ...
 
 ## 0.94beta (February 2025)  
