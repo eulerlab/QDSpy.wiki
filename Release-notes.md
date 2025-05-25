@@ -3,6 +3,7 @@
 - Being able to save the background color explicitly in the `.pickle` file.
 
 ## Open issues
+- Distortion does not work yet on the Raspberry Pi (shader version issue).
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used.- Stimulus containing a wait raises an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 - **Gamma LUT functionality does not work reliably**. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 - _Linux version:_ When running QDSpy via SSH, `q` does not abort stimulus presentation.
@@ -10,9 +11,23 @@
 
 
 ## 0.9.6 (started)  
+#### New feature(s):
+- [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
 
 ## 0.95beta (May 2025)
-- Aims: MQTT version, increased Linux compatibility (Raspberry Pi) ...
+- Linux compatibility (with a focus on the Raspberry Pi 5) was improved
+- Helper functions for `QDSpy_stim_movie.py` added to remove direct calls to `pyglet`  in that module    
+
+#### New feature(s):
+- [MQTT version](https://github.com/eulerlab/QDSpy/wiki/Running-QDSpy-as-MQTT-client): `QDSpy_MQTT_main.py` is a headless version of QDSpy that can be controlled via [MQTT](https://en.wikipedia.org/wiki/MQTT) messages. Provided is also a simple test client (`test_mqtt.py`). 
+- Distortion shader (experimental): This feature applies a "distortion" shader to the final stimulus (w/p changing the stimulus scripts), which can be used to adapt the stimulus presentation geometrically to the shape of the projection surface (e.g., to the inside of a sphere). Currently, this feature can only be activated in `QDSpy_global.py`:
+```
+# Distortion shader
+QDSpy_useDistort            = False
+QDSpy_distort_vertex        = "distort_vertex_shader.glsl"
+QDSpy_distort_fragment      = "distort_barrel.frag"
+```
+`distort_barrel.frag` contains the distortion code (here, a barrel distortion) that needs to be adapted to the projection geometry.
 
 ## 0.94beta (February 2025)  
 - Some bug fixes:
