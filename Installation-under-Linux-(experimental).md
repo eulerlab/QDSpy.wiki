@@ -104,9 +104,10 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
    str_digitalio_board_type = RaspberryPi
    ```
 
-## Current issues
+## Trouble shooting and current issues
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
 
+- If you need to uninstall `uv` and its data (e.g., for a fresh start), follow the instructions [here](https://docs.astral.sh/uv/getting-started/installation/#uninstallation).
 - OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
 - If `import PyQt6` fails, try to install it using `pip install PyQt6 --only-binary :all:` from within the virtual environment.
 
