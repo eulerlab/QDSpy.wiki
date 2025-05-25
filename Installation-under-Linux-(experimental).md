@@ -2,7 +2,7 @@
 - [Current issues](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#current-issues)
 - [Notes for developers](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)#notes-for-developers)
 
-## Installation on a Raspberry Pi 4B or 5
+## Installation on a Raspberry Pi 5
 
 The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) running 64-bit Raspbian (bookworm). Note that the last adjustments of these instructions were based on an installation on a Raspberry Pi 5. For the installation, we assume that:
 
@@ -11,6 +11,8 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 - SSH and I2C must be enabled; bluetooth should be off if not needed.
 - The system is up to date (`sudo apt update`, `sudo apt dist-upgrade`).
 - Make sure that the graphics card runs at 60 Hz refresh rate.
+
+> NOTE: _The `uv` package manager is not yet supported._
 
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
@@ -106,7 +108,6 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
 
 - OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
-- No GUI under Linux
 - If `import PyQt6` fails, try to install it using `pip install PyQt6 --only-binary :all:` from within the virtual environment.
 
 ## Notes for developers
