@@ -4,7 +4,7 @@ For installation instructions under Linux, see [here](https://github.com/eulerla
 
 __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
 
-## Installation under Windows 11 (recommended)
+## Installation under Windows 11 using `uv` (recommended)
 
 This version uses [`uv`](https://github.com/astral-sh/uv), a new and fast Python package and project manager, written in Rust. It assumes that you are using Windows powershell.
 
@@ -36,7 +36,7 @@ This version uses [`uv`](https://github.com/astral-sh/uv), a new and fast Python
    Note that when using the command for the first time, `uv` will automatically create a virtual environment and install the required packages.
 
 
-## Installation under Windows 11 (deprecated)
+## Installation under Windows 11 using `pip` (deprecated)
 
 1. Install Python from [python.org](https://www.python.org/)
 
