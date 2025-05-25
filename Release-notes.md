@@ -27,7 +27,7 @@
    QDSpy_distort_vertex        = "distort_vertex_shader.glsl"
    QDSpy_distort_fragment      = "distort_barrel.frag"
    ```
-   `distort_barrel.frag` contains the distortion code (here, a barrel distortion) that needs to be adapted to the projection geometry.
+   The shader program `distort_barrel.frag` contains the distortion code (here, a barrel distortion) that needs to be adapted to the projection geometry.
 
 ## 0.94beta (February 2025)  
 - Some bug fixes:
