@@ -10,11 +10,11 @@
 - Stimulus containing a **__wait__ raises an uncaught error** if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 
 
-## 0.9.6 (started)  
+## 0.9.6 (started) - experimental branch
 #### New feature(s):
 - [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
 
-## 0.95beta (May 2025)
+## 0.95beta (May 2025) - experimental merged to main branch
 - Linux compatibility (with a focus on the Raspberry Pi 5) was improved
 - Helper functions for `QDSpy_stim_movie.py` added to remove direct calls to `pyglet`  in that module    
 
