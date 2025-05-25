@@ -15,6 +15,7 @@
 - [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
 
 ## 0.95beta (May 2025) - experimental merged to main branch
+- Switched to [`uv`](https://github.com/astral-sh/uv) for [installation and package management](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Windows#installation-under-windows-11-using-uv-recommended)
 - Linux compatibility (with a focus on the Raspberry Pi 5) was improved
 - Helper functions for `QDSpy_stim_movie.py` added to remove direct calls to `pyglet`  in that module    
 
