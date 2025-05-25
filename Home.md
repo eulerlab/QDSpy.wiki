@@ -2,7 +2,7 @@ QDSpy is a software for generating and presenting stimuli for visual neuroscienc
 
 *For disclaimer, see [here](http://qdspy.eulerlab.de/disclaimer.html#disclaimer-of-warranty).*
 
-For the detailed manual, see [here](http://qdspy.eulerlab.de/).  
+For the detailed manual, see [here](http://qdspy.eulerlab.de/). Note that the installation procedure is outdated in the manual and replaced by the description in this wiki (see below). 
 
 ## Content
 
