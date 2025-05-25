@@ -16,6 +16,57 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 
 ### Installation using the package manager `uv`
 
+1. Install the package manager [`uv`](https://github.com/astral-sh/uv); for details, see [here](https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_1):
+    ```bash
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    ```
+
+2. Clone the experimental branch of QDSpy:
+
+    ```bash
+    git clone -b experimental https://github.com/eulerlab/QDSpy.git
+    ```
+
+3. Install required packages:
+    
+    ```bash
+    sudo apt install python3-pyqt6
+    sudo apt-get install libatlas-base-dev
+    sudo apt-get install mesa-utils
+    sudo apt install libhidapi-hidraw0
+    sudo apt install libhidapi-libusb0
+    ``` 
+
+4. Make sure that the QDSpy directory is known to the system by editing `.bashrc`:
+
+    ```bash
+    sudo nano ~/.bashrc
+    ```
+    Add the following lines at the end:
+    ```bashrc
+    PATH="${PATH}:/home/qdspy/QDSpy"
+    export PATH
+    PYTHONPATH="${PYTHONPATH}:/home/qdspy/QDSpy"
+    export PYTHONPATH
+    export DISPLAY=:0
+    ```
+    ... and reboot.
+
+5. Create a virtual environment and make `PyQt6` available:
+
+    ```bash
+    cd QDSpy
+    uv venv
+    uv pip install PyQt6 --no-build
+    ```
+
+6. Finish installation by running QDSpy via `uv` for the first time. The same command will also be used to run QDSpy later.
+
+    ```bash
+    uv run QDSpy_GUI_main.py
+    ```
+
+
 ### "Conventional" installation
 
 1. Start by creating a new Python environment in the `home` directory and activate the environment:
