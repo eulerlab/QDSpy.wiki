@@ -12,9 +12,11 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 - The system is up to date (`sudo apt update`, `sudo apt dist-upgrade`).
 - Make sure that the graphics card runs at 60 Hz refresh rate.
 
-> NOTE: _The `uv` package manager is not yet supported._
-
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
+
+### Installation using the package manager `uv`
+
+### "Conventional" installation
 
 1. Start by creating a new Python environment in the `home` directory and activate the environment:
 
@@ -81,24 +83,26 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
     ```
     If you get error messages, some parameters may not have been correctly set yet (see next point).
 
-6. Change some settings from the default in the respective sections of the configuration file (`QDSpy.ini`). A fresh configuration file is always generated when starting QDSpy, if no `QDSpy.ini` is found:
-   To direct the stimulus window as fullscreen to display #0:
+### After the installation
+
+Change some settings from the default in the respective sections of the configuration file (`QDSpy.ini`). A fresh configuration file is always generated when starting QDSpy, if no `QDSpy.ini` is found:
+- To direct the stimulus window as fullscreen to display #0:
    ```ini
    [Stage]
    int_screen_width_pix = 0
    int_screen_index = 0
    ```
-   To enable the use of movies, which are internally treated as textures:
+- To enable the use of movies, which are internally treated as textures:
    ```ini
    [Tweaking]
    bool_use3dtextures = 1
    ```
-   To disable sound, which is not yet supported:
+- To disable sound, which is not yet supported:
    ```ini
    [Sound]
    bool_use_sound = False
    ``` 
-   To use digital I/O:
+- To use digital I/O:
    ```ini
    [Timing]
    str_digitalio_board_type = RaspberryPi
@@ -108,8 +112,8 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 For a detailed list of open and solved issues, see [release notes](https://github.com/eulerlab/QDSpy/wiki/Release-notes).
 
 - If you need to uninstall `uv` and its data (e.g., for a fresh start), follow the instructions [here](https://docs.astral.sh/uv/getting-started/installation/#uninstallation).
-- OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
 - If `import PyQt6` fails, try to install it using `pip install PyQt6 --only-binary :all:` from within the virtual environment.
+- OpenGL support for `SwapIntervalEXT()` not present? So far not an issue?
 
 ## Notes for developers
 
