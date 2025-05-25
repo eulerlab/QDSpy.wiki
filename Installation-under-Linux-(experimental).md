@@ -14,7 +14,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
 
 > NOTE: _When remote-connecting via SSH and if a warning appears (` WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`), then remove all keys belonging to that host with `ssh-keygen -R raspberrypi`._
 
-### Installation using the package manager `uv`
+### Installation using the package manager `uv` (recommended)
 
 1. Install the package manager [`uv`](https://github.com/astral-sh/uv); for details, see [here](https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_1):
     ```bash
