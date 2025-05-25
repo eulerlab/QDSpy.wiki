@@ -1,5 +1,4 @@
 These are the latest instructions for the QDSpy installation under Windows 11.  
-For more details, see [manual](http://qdspy.eulerlab.de/installation.html#installation).  
 For installation instructions under Linux, see [here](https://github.com/eulerlab/QDSpy/wiki/Installation-under-Linux-(experimental)). 
 
 __Note:__ _With v0.91 and higher, the latest release of `pyglet` version 1 (currently v.1.5.29) can be used. Previous releases of QDSpy require `pyglet` v1.4.10. If you use an older QDSpy release, change line for `pyglet` installation below accordingly._
