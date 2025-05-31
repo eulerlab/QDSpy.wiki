@@ -11,6 +11,8 @@
 
 
 ## 0.9.6 (started) - experimental branch
+- Some small improvements to the GUI under Linux.
+
 #### New feature(s):
 - [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
 
