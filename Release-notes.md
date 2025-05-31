@@ -11,7 +11,8 @@
 
 
 ## 0.9.6 (started) - experimental branch
-- Some small improvements to the GUI under Linux.
+- Linux: Some small improvements to the GUI (sort stimulus names alphabetically and show selected stimulus name w/o path)
+- Linux: Account for differences in `hid` (untested)
 
 #### New feature(s):
 - [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
