@@ -8,7 +8,7 @@
 
 #### Raspberry Pi/Linux
 - Distortion shader does not work yet; shader programs need to be adapted.
-- Large image montages (for movies) can cause a renderer error (probably related to 3D texture use). 
+- Stimuli containing movies (from montages) run slowly, causing frame drops. Stimuli containing videos are fine. In addition, large image montages (for movies) can cause a renderer error (probably related to 3D texture use). 
 - When running QDSpy via SSH, `q` does not abort stimulus presentation.
 #### Windows
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
