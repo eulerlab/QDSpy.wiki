@@ -14,8 +14,10 @@
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
 ## 0.9.6 (started) - experimental branch
-- Linux: Some small improvements to the GUI (sort stimulus names alphabetically and show selected stimulus name w/o path)
-- Linux: Account for differences in `hid` (untested)
+- Raspberry Pi/Linux: 
+   - Some small improvements to the GUI (sort stimulus names alphabetically and show selected stimulus name w/o path)
+   - Account for differences in `hid` (untested)
+- Better error handling in `renderer_opengl.py` 
 
 #### New feature(s):
 - [Batch mode](https://github.com/eulerlab/QDSpy/wiki/Batch-mode): This allows presenting a list of stimuli in one batch.
