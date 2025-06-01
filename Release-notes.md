@@ -4,7 +4,7 @@
 
 ## Open issues
 - Stimulus containing a wait can raise an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
-- **Gamma LUT functionality does not work reliably**. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
+- Gamma LUT functionality does not work reliably. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 
 #### Raspberry Pi/Linux
 - Distortion shader does not work yet; shader programs need to be adapted.
