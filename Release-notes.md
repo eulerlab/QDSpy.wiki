@@ -3,16 +3,15 @@
 - Being able to save the background color explicitly in the `.pickle` file.
 
 ## Open issues
-### Raspberry Pi/Linux
-- Distortion shader does not work yet; shader programs need to be adapted.
-- Large image montages (for movies) can cause a renderer error (probably related to 3D texture use). This probably also causes movies being displayed off-centre. 
-- When running QDSpy via SSH, `q` does not abort stimulus presentation.
-### Windows
-- Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
-### General
 - Stimulus containing a wait can raise an uncaught error if no respective hardware is connected (e.g., stimulus `noise_Colored_Wait.py`)
 - **Gamma LUT functionality does not work reliably**. It works with a single screen, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 
+#### Raspberry Pi/Linux
+- Distortion shader does not work yet; shader programs need to be adapted.
+- Large image montages (for movies) can cause a renderer error (probably related to 3D texture use). This probably also causes movies being displayed off-centre. 
+- When running QDSpy via SSH, `q` does not abort stimulus presentation.
+#### Windows
+- Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
 ## 0.9.6 (started) - experimental branch
 - Linux: Some small improvements to the GUI (sort stimulus names alphabetically and show selected stimulus name w/o path)
