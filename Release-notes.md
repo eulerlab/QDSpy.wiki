@@ -17,6 +17,7 @@
 - Raspberry Pi/Linux: 
    - Some small improvements to the GUI (sort stimulus names alphabetically and show selected stimulus name w/o path)
    - Account for differences in `hid` (untested)
+   - Issue with not centred movies when `bool_use3dtextures == 1` fixed
 - Better error handling in `renderer_opengl.py` 
 
 #### New feature(s):
