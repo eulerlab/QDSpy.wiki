@@ -1,5 +1,5 @@
 ## Feature requests
-- Command line options to convert stimuli into some defined format (e.g., movie, hd5 or numpy data file) with a given frame rate
+- Command line options to convert stimuli into some defined format (e.g., `.hd5` or `numpy` data file) with a given frame rate
 - Being able to save the background color explicitly in the `.pickle` file.
 
 ## Open issues
