@@ -94,7 +94,7 @@ The following procedure was tested on a Raspberry Pi 4B (4 GB) and 5 (8 GB) runn
     sudo apt install libhidapi-libusb0
     pip install hidapi hid
     pip install pyglet==1.5.29
-    pip install "moviepy<2.0" 
+    pip install moviepy 
     pip install psutil pyserial
     pip install pyopengl
     pip install pygame
