@@ -10,17 +10,18 @@
 - **Distortion shader does not work yet**; shader programs need to be adapted.
 - **Stimuli containing movies (from montages) run too slowly**, causing frame drops. Stimuli containing videos are fine. In addition, large image montages (for movies) can cause a renderer error (probably related to 3D texture use). 
 - When running QDSpy via SSH, `q` does not abort stimulus presentation.
+#### Windows
+- Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy with `pyglet>1.5.5` and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
 ## 0.9.7 (started) - experimental
 - Plan(s)
    - Fixing distort shader on Raspberry Pi/Linux
 
 - __Major refactoring of the code; now only the main Python scripts (i.e. `QDSpy_GUI_main.py`, `QDSpy_MQTT_main.py`), the API file (`QDS`), and the specific setup-related files and folders (e.g., `QDSpy.ini`, `Stimuli`) are in the root folder.__
-- New class of devices (`LightSource`), with the implementation of Lumencor Aura III (`qds\devices\saura3.py`)
-- `Lightcrafter` (if of type `lcr4500`) now accepts an external lightsource, which can be controlled via the QDSpy GUI. Currently only using the Aura III LEDs' intensity property (no use of internal calibration yet).
 
-- Some bug fixes:
-  - Windows: Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy with `pyglet>1.5.5` and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
+### New feature(s):
+   - New class of devices (`LightSource`), with the implementation of Lumencor Aura III (`qds\devices\saura3.py`)
+   - `Lightcrafter` (if of type `lcr4500`) now accepts an external lightsource, which can be controlled via the QDSpy GUI. Currently only using the Aura III LEDs' intensity property (no use of internal calibration yet).
 
 ## 0.9.6 (June 2025) - experimental merged to main branch
 - Raspberry Pi/Linux: 
