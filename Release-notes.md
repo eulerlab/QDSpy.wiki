@@ -19,7 +19,7 @@
 
 - __Major refactoring of the code; now only the main Python scripts (i.e. `QDSpy_GUI_main.py`, `QDSpy_MQTT_main.py`), the API file (`QDS`), and the specific setup-related files and folders (e.g., `QDSpy.ini`, `Stimuli`) are in the root folder.__
 
-### New feature(s):
+#### New feature(s):
    - New class of devices (`LightSource`), with the implementation of Lumencor Aura III (`qds\devices\saura3.py`)
    - `Lightcrafter` (if of type `lcr4500`) now accepts an external lightsource, which can be controlled via the QDSpy GUI. Currently only using the Aura III LEDs' intensity property (no use of internal calibration yet).
 
