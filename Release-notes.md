@@ -14,9 +14,12 @@
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy. It appears to result from some interaction between `pyglet` v1.5.6 and higher and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
 ## 0.9.7 (started) - experimental
-- Plans
-   - Adding lightsources (e.g., Aura III)
+- Plan(s)
    - Fixing distort shader on Raspberry Pi/Linux
+
+- __Major refactoring of the code; now only the main Python scripts (i.e. `QDSpy_GUI_main.py`, `QDSpy_MQTT_main.py`), the API file (`QDS`), and the specific setup-related files and folders (e.g., `QDSpy.ini`, `Stimuli`) are in the root folder.__
+- New class of devices (`LightSource`), with the implementation of Lumencor Aura III (`qds\devices\saura3.py`)
+- `Lightcrafter` (if of type `lcr4500`) now accepts an external lightsource, which can be controlled via the QDSpy GUI. Currently only using the Aura III LEDs' intensity property (no use of internal calibration yet).
 
 ## 0.9.6 (June 2025) - experimental merged to main branch
 - Raspberry Pi/Linux: 
