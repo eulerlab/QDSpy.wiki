@@ -7,16 +7,14 @@
 - Gamma LUT functionality does not work reliably. It can work with a single screen under Windows, but not for all multiple screen configurations. The respective code has not changed, therefore I am unsure of the cause (changed packages, e.g. `pyglet`, `pyqt6` seem not to be responsible). 
 
 #### Raspberry Pi/Linux
-- **Distortion shader does not work yet**; shader programs need to be adapted.
 - **Stimuli containing movies (from montages) run too slowly**, causing frame drops. Stimuli containing videos are fine. In addition, large image montages (for movies) can cause a renderer error (probably related to 3D texture use). 
 - When running QDSpy via SSH, `q` does not abort stimulus presentation.
 #### Windows
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy with `pyglet>1.5.5` and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
 ## 0.9.7 (started) - experimental
-- Plan(s)
-   - Fixing distort shader on Raspberry Pi/Linux
-
+- Fixed distort shader in Raspberry Pi/Linux version.
+- New preliminary device file for LightCrafter DLP4710EVM-LC (`lightcrafter_4710.py`). It appears as if it is using the same API via I2C like the DLP 230NP, but could not test on real device so far.
 - __Major refactoring of the code; now only the main Python scripts (i.e. `QDSpy_GUI_main.py`, `QDSpy_MQTT_main.py`), the API file (`QDS`), and the specific setup-related files and folders (e.g., `QDSpy.ini`, `Stimuli`) are in the root folder.__
 
 #### New feature(s):
