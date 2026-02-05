@@ -13,13 +13,14 @@ This version uses [`uv`](https://github.com/astral-sh/uv), a new and fast Python
    ```
    pip install uv
    ```
-   If running `uv` results in an error, try replacing `user` with the username of the account under which you are logged in.
+
+3. Try running `uv` and if this results in an error, execute the following commands after replacing `user` with the username of the account under which you are logged in.
    ```
    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
    $env:Path = "C:\Users\user\.local\bin;$env:Path"
    ```
 
-3. Clone the branch of choice to a new location on your drive:  
+4. Clone the branch of choice to a new location on your drive:  
    ```
    git clone https://github.com/eulerlab/QDSpy.git
    ```
@@ -27,7 +28,20 @@ This version uses [`uv`](https://github.com/astral-sh/uv), a new and fast Python
    ```
    git clone -b experimental https://github.com/eulerlab/QDSpy.git
    ```
-4. Start QDSpy:
+
+5. Make sure that Windows knows the variable `PYTHONPATH` set to your QDSpy folder.   
+   To check, use:
+   ```
+   $env:PYTHONPATH
+   ```
+   To set the folder (e.g., for `c:\qdspy`), use:
+   ```
+   [System.Environment]::SetEnvironmentVariable("PYTHONPATH", $env:PYTHONPATH + ";c:\qdspy", [System.EnvironmentVariableTarget]::User)
+   ```
+
+6. Restart the shell
+
+7. Start QDSpy:
    ```
    cd QDSpy
    uv run QDSpy_GUI_main.py
