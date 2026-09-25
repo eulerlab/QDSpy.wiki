@@ -12,7 +12,7 @@
 #### Windows
 - Error message _`QWindowsContext: OleInitialize() failed:  "COM error 0x80010106: Der Threadmodus kann nicht nach dem Einstellen geändert werden."`_ appears when starting QDSpy with `pyglet>1.5.5` and `PyQt6`. I first thought it has no consequences but then saw that now the file dialog is not working anymore. For now, make sure that `pyglet` v1.5.5 is used under Windows.
 
-## Release notes v1.0.1 (September 2026, branche `pyglet2`)
+v1.0.1 - pyglet2 (September 2026)
 
 ### New features
 - The "distortion" post-processing shader (barrel distortion of the whole stimulus, `QDSpy_useDistort` in `QDSpy_global.py`) now actually works end-to-end; it had been present but effectively untested/unused before this release.
@@ -33,6 +33,10 @@
 ### Open issues:
 - The RPi5/GLES variants of the stimulus and distortion shaders were updated for consistency but not verified on actual RPi5 hardware as part of this migration; they compile correctly against a desktop OpenGL driver.
 - `QDSpy_useDistort` remains a source-level constant in `QDSpy_global.py` rather than a config-file or GUI option.
+
+## 0.9.9 - main
+- Same as v1.0.1 except migration to `pyglet`v2.x.
+
 
 ## 0.9.7 (started) - experimental
 - Fixed distort shader in Raspberry Pi/Linux version.
